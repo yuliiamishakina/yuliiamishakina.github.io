@@ -3011,6 +3011,32 @@ dialog#cv .dlg-bot a:focus-visible{outline:2px solid var(--merlot);outline-offse
 dialog#cv .dlg-bot{gap:10px;flex-wrap:wrap}
 dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset 0 0 0 1.5px var(--merlot)}
 @media (max-width:420px){dialog#cv .dlg-bot{justify-content:stretch}dialog#cv .dlg-bot a{flex:1;text-align:center;padding:10px 12px}}
+
+/* PHONE FIXES (Dec 28) */
+@media (max-width:860px){
+  .bigw{display:block;width:var(--w);max-width:none;margin:0 auto}
+  .bigw .fd{margin:0 auto}
+  .hscrap{display:none}
+}
+@media (max-width:760px){
+  .hero h1{margin-bottom:58px}
+  .bigw{margin-bottom:26px}
+  /* about: no sticky tags, badge sits between heading and bio, smaller */
+  .atags{display:none}
+  .about{display:flex;flex-direction:column;gap:0}
+  .about>.reveal:first-child{display:contents}
+  .about .shead{order:1}
+  .about .lanyard{order:2;align-self:center;margin:-6px auto 22px;zoom:.62}
+  .about .awin{order:3}
+  .lanyard .strap{height:110px}
+  /* tools: tidy 2-column grid, no moving strip */
+  .tools{-webkit-mask:none;mask:none;overflow:visible;padding:0 20px 24px}
+  .track{animation:none;width:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .track .tool:nth-child(n+12){display:none}
+  .tool{white-space:normal;gap:10px;padding:10px 12px 10px 10px;border-radius:16px;font-size:13.5px;line-height:1.25;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 6px 18px rgba(42,21,24,.08);border:1px solid #f1ecec}
+  .tool img{width:40px;height:40px;border-radius:10px}
+  .tool small{font-size:11px;margin-top:2px}
+}
 </style>
 
 <main>
