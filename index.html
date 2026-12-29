@@ -3026,7 +3026,7 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
   .about{display:flex;flex-direction:column;gap:0}
   .about>.reveal:first-child{display:contents}
   .about .shead{order:1}
-  .about .lanyard{order:2;align-self:center;margin:-6px auto 22px;zoom:.62}
+  .about .lanyard{order:2;align-self:center;margin:-6px auto 22px;transform:scale(.62);transform-origin:50% 0;margin-bottom:-216px}
   .about .awin{order:3}
   .lanyard .strap{height:110px}
   /* tools: tidy 2-column grid, no moving strip */
@@ -3037,6 +3037,9 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
   .tool img{width:40px;height:40px;border-radius:10px}
   .tool small{font-size:11px;margin-top:2px}
 }
+
+/* About tags: keep them still while the section fades in (a moving parent made them jump) */
+.about>.reveal:first-child{transform:none}
 </style>
 
 <main>
