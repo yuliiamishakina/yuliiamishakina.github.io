@@ -3040,6 +3040,87 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
 
 /* About tags: keep them still while the section fades in (a moving parent made them jump) */
 .about>.reveal:first-child{transform:none}
+
+/* FEIRM: shopping journey, phone, client quote */
+.dwrap .fshop{position:relative;margin-top:8px}
+.dwrap .ftags{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;padding-top:34px}
+.dwrap .ftag{position:relative;appearance:none;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:var(--ink);transform:rotate(var(--t));transform-origin:50% 0;transition:transform .45s cubic-bezier(.3,1.4,.4,1)}
+.dwrap .ftag::before{content:"";position:absolute;left:50%;top:-34px;width:1.5px;height:50px;background:linear-gradient(#cfc3b0,#a89880);transform:translateX(-50%)}
+.dwrap .ftg{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:150px;padding:44px 20px 20px;box-sizing:border-box;background:linear-gradient(160deg,#ead8b4,#d9c296);clip-path:polygon(18% 0,82% 0,100% 14%,100% 100%,0 100%,0 14%);filter:drop-shadow(0 10px 10px rgba(0,0,0,.35));text-align:left;transition:background .3s}
+.dwrap .ftg::after{content:"";position:absolute;left:50%;top:13px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#2b2238;box-shadow:inset 0 0 0 2.5px #c9b083}
+.dwrap .ftg svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.dwrap .ftg small{font-family:"Reenie Beanie",cursive;font-size:22px;line-height:1;color:#7a5d3a;margin-top:18px}
+.dwrap .ftg b{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.dwrap .ftag:hover{transform:rotate(0) translateY(-4px)}
+.dwrap .ftag.on{transform:rotate(0) translateY(-8px)}
+.dwrap .ftag.on .ftg{background:linear-gradient(160deg,#d6f0b8,#bfe59a)}
+.dwrap .ftag.on .ftg small{color:#3f7d3a}
+.dwrap .ftag:focus-visible{outline:none}
+.dwrap .ftag:focus-visible .ftg{box-shadow:inset 0 0 0 3px #3f7d3a}
+.dwrap .fask{position:relative;margin:30px 0 0;padding:38px 48px 44px;background:#f4efe4 url(assets/paper-grain.png);color:var(--ink);border-radius:3px;box-shadow:0 24px 40px -18px rgba(0,0,0,.6);transform:rotate(var(--r))}
+.dwrap .fasl{margin:0 0 10px;font-family:"Reenie Beanie",cursive;font-size:30px;line-height:1;color:#6b4f8a}
+.dwrap .faskq{margin:0;max-width:20ch;font-size:clamp(28px,3.6vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1.06}
+.dwrap .fasn{position:absolute;right:40px;bottom:30px;font-family:"Reenie Beanie",cursive;font-size:44px;color:#3f7d3a;transform:rotate(-6deg)}
+.dwrap .fask.flip .faskq{animation:fqin .45s ease both}
+@keyframes fqin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dwrap .flock{display:flex;align-items:center;gap:12px;margin:26px 0 0;font-size:14.5px;line-height:1.45;color:#cfc6da;max-width:60ch}
+.dwrap .flock svg{flex:none;width:22px;height:22px;fill:none;stroke:#bfe59a;stroke-width:1.7;stroke-linecap:round}
+.dwrap .fphone{position:absolute;right:-9%;bottom:-11%;width:210px;margin:0;z-index:4;transform:rotate(var(--r))}
+.dwrap .fphone img{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(0,0,0,.5))}
+.dwrap .fphone figcaption{position:absolute;left:-30px;top:-46px;font-family:"Reenie Beanie",cursive;font-size:32px;color:#bfe59a;transform:rotate(-8deg);white-space:nowrap}
+.dwrap .dproto .stk-proto{right:auto;left:-6%;bottom:-9%}
+.dwrap .fq{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.dwrap .fqk{margin:0 0 14px;font-family:"Reenie Beanie",cursive;font-size:34px;line-height:1;color:#bfe59a}
+.dwrap .fqbig{margin:0;font-size:clamp(34px,4.6vw,60px);font-weight:800;letter-spacing:-.035em;line-height:1.04;color:#fff}
+.dwrap .fqby{margin:22px 0 18px;font-size:16px;font-weight:600;color:#e6def0}
+.dwrap .fli{margin:0;background:#fff;border-radius:22px;overflow:hidden;color:#1d2226;box-shadow:0 30px 50px -20px rgba(0,0,0,.65);transform:rotate(var(--r));max-width:420px;justify-self:center}
+.dwrap .flibar{display:flex;align-items:center;gap:10px;padding:14px 18px;font-size:15px;font-weight:700}
+.dwrap .flibar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dwrap .fli img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.dwrap .flic{display:flex;gap:10px;padding:16px 16px 6px}
+.dwrap .fliav{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#2f5d3a;color:#fff;font-size:14px;font-weight:700}
+.dwrap .flib{background:#f2f2f2;border-radius:0 12px 12px 12px;padding:10px 13px 12px}
+.dwrap .flib b{display:block;font-size:14px}
+.dwrap .flib small{display:block;font-size:11.5px;color:#666;margin-bottom:6px}
+.dwrap .flib p{margin:0;font-size:13.5px;line-height:1.45}
+.dwrap .fli figcaption{padding:8px 16px 16px;text-align:center;font-family:"Reenie Beanie",cursive;font-size:24px;color:#6b4f8a}
+@media (max-width:900px){
+  .dwrap .ftags{grid-template-columns:repeat(3,1fr);row-gap:44px}
+  .dwrap .fphone{position:relative;right:auto;bottom:auto;width:190px;margin:36px auto 0}
+  .dwrap .fphone figcaption{left:-10px;top:-42px;font-size:28px}
+  .dwrap .dproto .stk-proto{left:auto}
+  .dwrap .fq{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:560px){
+  .dwrap .ftags{grid-template-columns:repeat(3,1fr);gap:40px 10px}
+  .dwrap .ftg{min-height:112px;padding:34px 12px 12px}
+  .dwrap .ftg::after{top:10px;width:10px;height:10px;margin-left:-5px}
+  .dwrap .ftg svg{width:22px;height:22px}
+  .dwrap .ftg small{font-size:18px;margin-top:10px}
+  .dwrap .ftg b{font-size:15px}
+  .dwrap .fask{padding:28px 24px 50px}
+  .dwrap .fasn{right:22px;bottom:12px;font-size:36px}
+}
+.dwrap .fqbig .nw{white-space:nowrap}
+
+.dwrap .fshh{max-width:22ch;margin-bottom:30px}
+.dwrap .frmi{max-width:none}
+.dwrap .fnotif{justify-self:center;width:100%;max-width:430px;box-sizing:border-box;padding:16px 18px 18px;border-radius:24px;background:rgba(248,245,252,.9);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);color:#1d1a22;box-shadow:0 30px 50px -22px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.4);transform:rotate(var(--r))}
+.dwrap .fnapp{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:12.5px;font-weight:600;color:#5b5662;letter-spacing:.01em}
+.dwrap .fnapp small{margin-left:auto;font-size:12px;font-weight:500;color:#8a8590}
+.dwrap .fnli{display:grid;place-items:center;width:20px;height:20px;border-radius:5px;background:#0a66c2;color:#fff;font-size:12px;font-weight:800;line-height:1}
+.dwrap .fnrow{display:flex;gap:12px;align-items:flex-start}
+.dwrap .fnrow b{font-size:15px}
+.dwrap .fnsub{font-size:14px;color:#5b5662}
+.dwrap .fnrow p{margin:5px 0 0;font-size:14.5px;line-height:1.45}
+.dwrap .fnotif .fliav{width:44px;height:44px;font-size:15px}
+@media (max-width:900px){.dwrap .frmi{max-width:88ch}}
+.dwrap .fnotif .fnrow b{color:#1d1a22;font-weight:700}
+.dwrap .fq{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.dwrap .fqbig{font-size:clamp(34px,4.1vw,54px)}
+.dwrap .fnotif{max-width:560px;padding:18px 24px 22px}
+.dwrap .fnrow p{font-size:15px}
+@media (max-width:900px){.dwrap .fq{grid-template-columns:1fr}}
 </style>
 
 <main>
@@ -3491,6 +3572,8 @@ const FSTAGES = [['21 Sep','The brief','A briefing workshop with the client: the
 const NBTABS = [[3.5,12.5],[17,11],[28.8,10.2],[39.6,9.8],[50,10.4],[61,21]];
 const PERSONAS = [['Aoife, 36','The Careful Builder','92 cows, Clare','Time and cash, and a prescription she can find'],['Niamh, 38','The System Setter','205 cows, Cork','Systems her employee can use'],['Conor, 35','The Fast Scaler','405 cows, Tipperary','Keeping three staff moving'],['Michael, 64','The Weather Reader','86 cows, Mayo','Ordering before a dry spell'],['John, 62','The Experienced Optimiser','200 cows, Wexford','Better margin from a supplier he trusts'],['Siobhán, 57','The Calm Coordinator','390 cows, Limerick','Removing herself as the bottleneck']];
 const PROTO = [['home','Home','A clear hero, an honest trust bar, and the services up front.'],['services','Services','Prescriptions in four steps, advisors and credit, on one page.'],['product','Product page','Member price, the delivery cost for that item, and an advisor to ask.'],['delivery','Delivery','The full price table and returns, in plain words.']];
+const FJ = [['find','Can a farmer find it on a phone, in the middle of a field?','<circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/>'],['trust','Is it clear who is behind it, and why to believe them?','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/>'],['get advice','How easy is it to ask a question?','<path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.4-4.7A8.5 8.5 0 1 1 21 12z"/>'],['order','Are the price and the delivery clear before paying?','<circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h2.8l2.4 11.6a1.8 1.8 0 0 0 1.8 1.4h8.3a1.8 1.8 0 0 0 1.8-1.4L21 7.5H6.1"/>'],['come back','Is there a good reason to order again?','<path d="m17 2.5 3.5 3.5-3.5 3.5"/><path d="M3.5 11v-1A4 4 0 0 1 7.5 6h13"/><path d="m7 21.5-3.5-3.5L7 14.5"/><path d="M20.5 13v1a4 4 0 0 1-4 4h-13"/>']];
+const ICO = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const PHASES = [['Phase 1, Dec – Feb','Foundations',0,3,'Tracking and the free tools first'],['Phase 2, Mar – May','Connect',3,6,'Connect the systems, and the flows that use them'],['Phase 3, Jun – Nov','Differentiate',6,12,'Bigger insight tools and three small pilots']];
 
 const feirmDesk = id => {
@@ -3524,7 +3607,7 @@ const feirmDesk = id => {
     <div class="ix dr" style="--r:0deg">
       <div class="ixtabs" role="tablist" aria-label="Research">${FR.map(([k,t],i) => `<button type="button" role="tab" class="ixtab${i?'':' on'}" data-i="${i}" aria-selected="${!i}">${t}</button>`).join('')}</div>
       <div class="ixbody"><div class="ixstack">${FR.map(([k,t,d,n],i) => `<article class="ixs${i?'':' front'}" data-i="${i}" style="--dp:${i}"${i?' aria-hidden="true"':''}><p class="plb">Research ${i + 1} of ${FR.length}</p><h3 class="ixt">${t}</h3><p>${n}</p><span class="ixno" aria-hidden="true">${i + 1}</span></article>`).join('')}</div>
-        ${dimg('binder-clip.webp','ixclip','--r:-4deg;--d:.5s')}</div>
+        </div>
     </div>
   </div></section>
 
@@ -3545,21 +3628,44 @@ const feirmDesk = id => {
   </div></section>
 
   <section class="ds"><div class="din">
+    <h2 class="dh2 fshh">Before we suggested anything, we went through the whole buying journey ourselves.</h2>
+    <div class="fshop">
+      <div class="ftags" role="tablist" aria-label="Steps of the buying journey">${FJ.map(([t,q,ic],i) => `<button type="button" role="tab" class="ftag${i?'':' on'}" data-i="${i}" aria-selected="${!i}" style="--t:${[-3,2,-1.5,3,-2][i]}deg"><span class="ftg">${ICO(ic)}<small>step ${i + 1}</small><b>${t}</b></span></button>`).join('')}</div>
+      <div class="fask dr" style="--r:-.8deg"><p class="fasl">what we asked</p><p class="faskq" aria-live="polite">${FJ[0][1]}</p><span class="fasn" aria-hidden="true">1/5</span></div>
+      <p class="flock">${ICO('<rect x="4.5" y="11" width="15" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>')}Feirm is a real client, so what we found stays with them. This is how we looked.</p>
+    </div>
+  </div></section>
+
+  <section class="ds"><div class="din">
     ${glow('8%','30%','rgba(127,190,110,.45)',460)}${glow('70%','55%','rgba(150,110,200,.45)',520)}
-    <h2 class="dh2">The website we built</h2><p class="dp dintro">The research turned into wireframes for new and improved pages, and then into a working prototype of the co-op’s website. Pick a page to look around.</p>
+    <h2 class="dh2">The website we built</h2><p class="dp dintro">The research turned into wireframes for new and improved pages, and then into a working prototype of the co-op’s website, built to work just as well on a phone in the yard. Pick a page to look around.</p>
     <div class="dproto">
       ${glass('feirm prototype',`<div class="btabs" role="tablist" aria-label="Prototype pages">${PROTO.map(([k,t],i) => `<button type="button" role="tab" class="btab${i?'':' on'}" data-i="${i}" aria-selected="${!i}">${t}</button>`).join('')}</div><div class="bview">${PROTO.map(([k,t],i) => `<img src="${A('feirm/proto-'+k+'.jpg')}" alt="Feirm prototype: ${t}" class="${i?'':'on'}" loading="lazy">`).join('')}</div>`,'dbrowser','--r:0deg')}
+      <figure class="fphone dr" style="--r:3deg;--d:.35s"><img src="${A('feirm/proto-phone.webp')}" alt="The Feirm prototype on a phone" loading="lazy"><figcaption>and on a phone</figcaption></figure>
       ${sticky(`<span class="plb">What changed</span><b class="bnote">${PROTO[0][2]}</b>`,'stk-proto','--r:3deg;--d:.5s')}
     </div>
   </div></section>
 
   <section class="ds"><div class="din">
     <h2 class="dh2 dcen">The roadmap</h2>
-    <p class="dp dintro dcen">The MarTech strategy I led. The co-op didn’t need lots of new software. It needed the tools it already had to work together. So the plan has three steps over 12 months, each with a budget, owners and risks, and each linked to a SMART objective.</p>
+    <p class="dp dintro dcen frmi">The MarTech strategy I led. The co-op didn’t need lots of new software, it needed its tools to work together: three steps over 12 months, each with a budget, owners, risks and a SMART objective.</p>
     <p class="dtags dcen"><span>Over 40 technologies, each scored on</span>${['Cost','Ability','Futureproofing','Ease'].map(t => `<b>${t}</b>`).join('')}</p>
     ${glow('60%','40%','rgba(127,190,110,.35)',480)}
     ${glass('roadmap, December 2026 to November 2027',`<div class="rmap"><div class="rmonths">${months.map(m => `<span>${m}</span>`).join('')}</div><div class="rphases">${PHASES.map(([p,n,s,e,t]) => `<div class="rph" style="--s:${s};--e:${e}"><span class="plb">${p}</span><b>${n}</b><small>${t}</small></div>`).join('')}</div><div class="rrev">${[3,6,9,12].map(m => `<i style="--m:${m}"></i>`).join('')}<span>Quarterly reviews</span></div><p class="rkey">Reviewed every quarter: end of February, May, August and November.</p></div>`,'droadmap','--r:0deg;--d:.2s')}
     <div class="pins">${[['Step 1','Connect','Get the tools the co-op already pays for talking to each other, so the second order, the follow-up and the delivery update happen without anyone having to remember.'],['Step 2','Learn','The new website had just launched, so first see what works: where farmers spend time, what they look at, and which ad or page leads to a phone order.'],['Step 3','Grow','New technology no Irish farm supplier visibly runs yet, each one tested small, with a rule for when to stop.']].map(([n,l,t],i) => sticky(`<i class="pin" aria-hidden="true"></i><span class="plb">${n}</span><b class="hand">${l}</b><span>${t}</span>`,'',`--r:${[-2.5,1.5,-1.5][i]}deg;--d:${.4+i*.15}s`)).join('')}</div>
+  </div></section>
+
+  <section class="ds dquote"><div class="din fq">
+    <div class="fqtext">
+      <p class="fqk">what the client said</p>
+      <blockquote class="fqbig">“A superbly <span class="nw">in-depth</span> analysis and vision across the business.”</blockquote>
+      <p class="fqby">James Freeman, General Manager, Feirm Co-op</p>
+      <p class="dp dsoft">Our pitch won, and James left this comment under my LinkedIn post about the project, for everyone to see.</p>
+    </div>
+    <div class="fnotif dr" style="--r:2deg;--d:.3s" role="img" aria-label="LinkedIn notification: James Freeman, General Manager at Feirm Coop, commented on my post">
+      <p class="fnapp"><span class="fnli" aria-hidden="true">in</span>LinkedIn<small>now</small></p>
+      <div class="fnrow"><span class="fliav" aria-hidden="true">JF</span><div><b>James Freeman</b> <span class="fnsub">commented on your post</span><p>A huge well done to Zhasmin, Kevin, Mark and Yuliia on a superbly indepth analysis and vision across the business Feirm Coop. The future is very bright for you all</p></div></div>
+    </div>
   </div></section>
 
   <section class="ds dend"><div class="din">
@@ -3701,6 +3807,10 @@ const wireDesk = root => { const dw = $('.dwrap', root); if (!dw) return;
     const f = ixs[i]; f.classList.remove('pull'); void f.offsetWidth; f.classList.add('pull');
     ixt.forEach((t,j) => { t.classList.toggle('on', j === i); t.setAttribute('aria-selected', j === i); }); };
   ixt.forEach((t,i) => t.addEventListener('click', () => setIx(i)));
+  /* farmer shopping journey */
+  const ft = $$('.ftag', dw), fq = $('.faskq', dw), fn = $('.fasn', dw);
+  ft.forEach((t,i) => t.addEventListener('click', () => { ft.forEach((o,j) => { o.classList.toggle('on', j === i); o.setAttribute('aria-selected', j === i); });
+    fq.textContent = FJ[i][1]; fn.textContent = (i + 1) + '/5'; const p = fq.parentNode; p.classList.remove('flip'); void p.offsetWidth; p.classList.add('flip'); }));
   /* prototype browser */
   const bt = $$('.btab', dw), bimg = $$('.bview img', dw), bn = $('.bnote', dw);
   bt.forEach((t,i) => t.addEventListener('click', () => { bt.forEach((o,j) => { o.classList.toggle('on', j === i); o.setAttribute('aria-selected', j === i); });
