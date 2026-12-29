@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <style>
 :root{
   --merlot:#72262c; --ink:#2a1518; --soft:#6f5a5d; --line:#eee3e0;
@@ -3121,6 +3121,471 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
 .dwrap .fnotif{max-width:560px;padding:18px 24px 22px}
 .dwrap .fnrow p{font-size:15px}
 @media (max-width:900px){.dwrap .fq{grid-template-columns:1fr}}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===================== sknn. ===================== */
+.proj .skw{--be:#F1E3CF;--cr:#FAF5EE;--la:#C9A27C;--es:#7A4A33;--co:#D9694F;--ink:#0B0B0B;--mu:#6e5d50;--line:rgba(122,74,51,.16);--skbg:var(--cr);position:relative;overflow:clip;color:var(--ink);background:var(--cr);font-family:Poppins,system-ui,sans-serif}
+.proj .skw *{box-sizing:border-box}
+.proj .skw :where(button){font:inherit;color:inherit;cursor:pointer}
+.proj .skw button:focus-visible{outline:2px solid var(--co);outline-offset:3px}
+.proj .skin{position:relative;width:min(1120px,88%);margin:0 auto}
+.proj .sks{position:relative;padding:clamp(36px,4vw,48px) 0}
+.proj .skwm{font-family:Poppins,sans-serif;font-weight:800;font-style:italic;letter-spacing:-.045em;line-height:1}
+.proj .skfl{display:inline-block;width:1em;height:1em;vertical-align:middle}
+.proj .skfl .skfl-o ellipse{fill:none;stroke:currentColor;stroke-width:9}
+.proj .skfl .skfl-i ellipse{fill:var(--skbg)}
+.proj .skfl .skfl-c{fill:none;stroke:currentColor;stroke-width:4.5}
+.proj .skstar{position:absolute;pointer-events:none;fill:var(--co);opacity:.28;filter:blur(18px)}
+.proj .skk{margin:0 0 6px;font-size:12.5px;font-weight:600;color:var(--es);letter-spacing:.01em}
+.proj .skscr{margin:0 0 2px;font-family:"Great Vibes",cursive;font-size:30px;line-height:1.1;color:var(--co)}
+.proj .skh2{margin:0;font-size:clamp(28px,3.4vw,42px);font-weight:700;letter-spacing:-.035em;line-height:1.05;color:var(--ink)}
+.proj .skhead{margin-bottom:24px}
+.proj .skp{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--mu);max-width:60ch}
+.proj .sklb{margin:0 0 6px;font-size:12px;font-weight:600;color:var(--es);letter-spacing:.02em}
+.proj .sklb small{font-weight:400;color:var(--mu);margin-left:6px}
+.proj .sks{opacity:1}
+.proj .skw .in{animation:skin .5s ease both}
+@keyframes skin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* hero */
+.proj .skhero{background:linear-gradient(180deg,var(--be),var(--cr));padding-top:clamp(40px,5vw,60px)}
+.proj .skhg{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,56px);align-items:center}
+.proj .sk-s1{width:420px;height:420px;left:-160px;top:-120px}
+.proj .sk-s2{width:300px;height:300px;right:30%;bottom:-120px;opacity:.2}
+.proj .skht{position:relative;z-index:1}
+.proj .skt{margin:2px 0 0;display:flex;align-items:center;gap:.12em;font-size:clamp(84px,11vw,150px);color:var(--ink);--skbg:var(--be)}
+.proj .sk-hfl{width:.5em;height:.5em;color:var(--ink);transform:translateY(-.3em)}
+.proj .skmotto{margin:4px 0 18px;font-family:"Great Vibes",cursive;font-size:clamp(30px,3.2vw,40px);line-height:1;color:var(--es)}
+.proj .sklead{margin:0 0 14px;font-size:16px;line-height:1.6;color:#3b2f27;max-width:50ch}
+.proj .skcap{margin:0;font-family:"Reenie Beanie",cursive;font-size:26px;line-height:1.1;color:var(--co)}
+.proj .skhimg{position:relative;z-index:1;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 40px 70px -40px rgba(122,74,51,.65);transform:rotate(1.5deg)}
+.proj .skhimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+
+/* swatch tester */
+.proj .sktb{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(20px,3vw,34px);border-radius:30px;background:#fff;box-shadow:0 30px 60px -44px rgba(122,74,51,.6)}
+.proj .skstick{position:relative;max-width:620px;margin:0 auto 14px}
+.proj .skstick img{display:block;width:100%;height:auto}
+.proj .skglow{position:absolute;width:22%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.5);opacity:0;mix-blend-mode:multiply;transition:opacity .45s,transform .45s;pointer-events:none}
+.proj .skglow.g0{left:89%;top:39%;background:radial-gradient(circle,rgba(122,74,51,.28) 0%,rgba(122,74,51,.08) 45%,transparent 70%)}
+.proj .skglow.g1{left:10%;top:33%;background:radial-gradient(circle,rgba(185,129,79,.32) 0%,rgba(185,129,79,.08) 45%,transparent 70%)}
+.proj .skglow.g2{left:10%;top:46%;background:radial-gradient(circle,rgba(226,190,140,.45) 0%,rgba(241,227,207,.15) 45%,transparent 70%)}
+.proj .sktb[data-j="0"] .skglow.g0,.proj .sktb[data-j="1"] .skglow.g1,.proj .sktb[data-j="2"] .skglow.g2{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.proj .skjobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:6px;border-radius:22px;background:var(--cr);border:1px solid var(--line)}
+.proj .skjob{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid transparent;border-radius:16px;background:none;text-align:left;transition:background .25s,border-color .25s,box-shadow .25s}
+.proj .skjob i{flex:none;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.55),transparent 42%),var(--c);box-shadow:inset 0 -2px 4px rgba(0,0,0,.12),0 0 0 1px rgba(122,74,51,.12)}
+.proj .skjob span{font-size:14.5px;font-weight:600;line-height:1.15;color:var(--ink)}
+.proj .skjob small{display:block;font-size:11.5px;font-weight:400;color:var(--mu)}
+.proj .skjob:hover{background:rgba(241,227,207,.6)}
+.proj .skjob.on{background:var(--be);border-color:rgba(122,74,51,.35);box-shadow:0 6px 14px -10px rgba(122,74,51,.6)}
+.proj .skjob.on i{box-shadow:inset 0 -2px 4px rgba(0,0,0,.12),0 0 0 2px var(--be),0 0 0 3.5px var(--es)}
+.proj .skjd{margin:14px 0 0;font-size:15px;line-height:1.5;color:#3b2f27}
+.proj .skjd b{font-size:15.5px;color:var(--ink);margin-right:4px}
+.proj .skact{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.proj .skact span{padding:7px 14px;border-radius:999px;background:var(--be);font-size:13px;font-weight:500;color:var(--es)}
+.proj .skact .skref{background:none;border:1px dashed var(--la)}
+.proj .skpad{display:flex;flex-direction:column;gap:10px}
+.proj .skpadh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.proj .skpadh .sklb{margin:0}
+.proj .skclr{padding:7px 16px;border:1px solid rgba(122,74,51,.3);border-radius:999px;background:#fff;font-size:12.5px;font-weight:600;color:var(--es);transition:background .2s}
+.proj .skclr:hover{background:var(--be)}
+.proj .skcv{position:relative;aspect-ratio:1.05;border-radius:6px;background:url(assets/paper-grain.png),#fdfbf8;box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 34px -24px rgba(90,60,40,.55),0 0 0 1px rgba(122,74,51,.1);overflow:hidden;touch-action:none;transform:rotate(-1deg)}
+.proj .skcvl{position:absolute;left:16px;right:16px;bottom:12px;display:flex;align-items:baseline;gap:10px;margin:0;padding-top:8px;border-top:1px solid rgba(122,74,51,.15);font-size:15px;color:var(--ink);pointer-events:none}
+.proj .skcvl span{font-size:11px;color:var(--mu)}
+.proj .skcv canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.proj .skhint{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-family:"Reenie Beanie",cursive;font-size:30px;color:rgba(122,74,51,.45);pointer-events:none;transition:opacity .3s}
+.proj .skhint.gone{opacity:0}
+.proj .skpadf{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;color:var(--mu)}
+.proj .skpadf b{color:var(--ink)}
+.proj .skbd{width:14px;height:14px;border-radius:50%}
+
+/* brand dna */
+.proj .skdna{background:var(--cr)}
+.proj .skdg{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.proj .skven{position:relative;aspect-ratio:1.35;max-width:460px}
+.proj .skc{position:absolute;top:6%;width:62%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;justify-content:center;padding:0 9%;font-size:15px}
+.proj .skc b{font-size:20px;letter-spacing:-.02em}
+.proj .skc small{font-size:12.5px;color:var(--mu)}
+.proj .skc.a{left:0;background:rgba(201,162,124,.32);align-items:flex-start}
+.proj .skc.b{right:0;background:rgba(217,105,79,.18);align-items:flex-end;text-align:right}
+.proj .skvm{position:absolute;left:50%;top:6%;height:62%;display:flex;align-items:center;transform:translateX(-50%);font-size:30px}
+.proj .sknear{position:absolute;left:0;right:0;bottom:0;margin:0;text-align:center;font-size:13px;color:var(--mu)}
+.proj .sknear i{font-family:"Reenie Beanie",cursive;font-style:normal;font-size:21px;color:var(--es)}
+.proj .skq{margin:0 0 18px;font-size:clamp(19px,2vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.3}
+.proj .sk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:16px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proj .sk3 p:not(.sklb){margin:0;font-size:14px;line-height:1.45;color:#3b2f27}
+.proj .skcore{margin:0;font-family:"Great Vibes",cursive;font-size:32px;line-height:1.1;color:var(--es)}
+.proj .skvals{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0}
+.proj .skvals p{margin:0;flex:1 1 180px;padding:14px 16px;border-radius:18px;background:var(--be);font-size:13px;line-height:1.45;color:#4a3b31}
+.proj .skvals b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+.proj .skid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:28px;align-items:end}
+.proj .skmarks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.proj .skmk{display:flex;align-items:center;justify-content:center;gap:5px;aspect-ratio:1;border-radius:18px;font-size:clamp(17px,1.9vw,24px)}
+.proj .skmk .skfl{width:1.05em;height:1.05em}
+.proj .mk1{background:#fff;color:var(--ink);--skbg:#fff}
+.proj .mk2{background:var(--be);color:var(--ink);--skbg:var(--be)}
+.proj .mk3{background:var(--ink);color:var(--cr);--skbg:var(--ink);font-size:clamp(34px,4vw,48px)}
+.proj .mk4{background:var(--co);color:var(--cr)}
+.proj .skblobs{display:flex;gap:10px;flex-wrap:wrap}
+.proj .skblob{display:flex;flex-direction:column;align-items:center;gap:6px;padding:0;border:0;background:none;width:76px}
+.proj .skblob i{width:62px;height:56px;background:var(--c);border-radius:58% 42% 52% 48%/55% 50% 50% 45%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);transition:transform .3s cubic-bezier(.3,1.5,.5,1),border-radius .5s}
+.proj .skblob.b1 i{border-radius:44% 56% 40% 60%/50% 42% 58% 50%}.proj .skblob.b2 i{border-radius:60% 40% 55% 45%/40% 60% 40% 60%}.proj .skblob.b3 i{border-radius:50% 50% 42% 58%/62% 40% 60% 38%}.proj .skblob.b4 i{border-radius:46% 54% 60% 40%/50% 58% 42% 50%}
+.proj .skblob:hover i{transform:scale(1.07) rotate(-4deg)}
+.proj .skblob span{font-size:11.5px;line-height:1.25;text-align:center;color:#3b2f27}
+.proj .skblob small{display:block;font-size:11px;color:var(--mu)}
+.proj .skblob.copied small{color:var(--co);font-weight:600}
+
+/* competitors */
+.proj .skcomp{background:var(--be)}
+.proj .skcg{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,3vw,40px);align-items:start}
+.proj .skmsw,.proj .skpt2,.proj .skwtabs{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.6);margin-bottom:12px}
+.proj .skmsw button,.proj .skpt2 button,.proj .skwtabs button{padding:8px 16px;border:0;border-radius:999px;background:none;font-size:13.5px;font-weight:600;color:var(--mu);transition:background .25s,color .25s}
+.proj .skmsw button.on,.proj .skpt2 button.on,.proj .skwtabs button.on{background:var(--ink);color:#fff}
+.proj .skmap{position:relative;aspect-ratio:1.25;border-radius:26px;overflow:hidden;background:radial-gradient(circle at 78% 20%,rgba(217,105,79,.28),transparent 46%),radial-gradient(circle at 20% 85%,rgba(201,162,124,.4),transparent 50%),#fdf9f3}
+.proj .skax{position:absolute;background:rgba(122,74,51,.55)}
+.proj .skax.x{left:8%;right:8%;top:50%;height:1.5px}
+.proj .skax.y{top:8%;bottom:8%;left:50%;width:1.5px}
+.proj .skal{position:absolute;font-size:11.5px;color:var(--mu)}
+.proj .skal b{color:var(--co);font-weight:600}
+.proj .skal.yt{top:2.5%;left:50%;transform:translateX(-50%);white-space:nowrap}
+.proj .skal.yb{bottom:2.5%;left:50%;transform:translateX(calc(-100% - 8px))}
+.proj .skal.xl{left:2.5%;top:50%;transform:translateY(40%)}
+.proj .skal.xr{right:3%;bottom:2.5%;text-align:right}
+.proj .skpt{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;cursor:pointer;padding:3px 7px;border-radius:999px;transition:left .8s cubic-bezier(.5,0,.2,1),top .8s cubic-bezier(.5,0,.2,1),background .25s,box-shadow .25s}
+.proj .skpt.hl{background:#fff;box-shadow:0 6px 16px -8px rgba(122,74,51,.5)}
+.proj .b-sk{font-weight:800;font-style:italic;letter-spacing:-.04em;font-size:22px;color:var(--ink)}
+.proj .b-fe{font-weight:500;letter-spacing:.32em;font-size:9.5px}
+.proj .b-ro{font-weight:600;letter-spacing:.12em;font-size:12px}
+.proj .b-re{font-weight:600;letter-spacing:.14em;font-size:11.5px}
+.proj .b-rh{font-weight:700;letter-spacing:-.02em;font-size:18px}
+.proj .b-me{font-weight:600;letter-spacing:.2em;font-size:13px}
+.proj .skmap .b-sk{font-size:26px;color:var(--co)}
+.proj .skboard{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:4px}
+.proj .skrow{display:grid;grid-template-columns:118px 1fr 32px;align-items:center;gap:10px;width:100%;padding:9px 12px;border:0;border-radius:14px;background:none;text-align:left;transition:background .25s}
+.proj .skrow:hover{background:rgba(255,255,255,.45)}
+.proj .skrow.on{background:#fff}
+.proj .skrow i{position:relative;height:8px;border-radius:999px;background:rgba(122,74,51,.12);overflow:hidden}
+.proj .skrow i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:inherit;background:var(--la)}
+.proj .skboard li:first-child .skrow i::after{background:var(--co)}
+.proj .skrow b{font-size:16px;text-align:right}
+.proj .skbreak{padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.55)}
+.proj .skbreak>p{margin:0 0 8px}
+.proj .skbreak span{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:12.5px;color:#4a3b31}
+.proj .skbreak em{font-style:normal}
+.proj .skbreak i{display:inline-flex;gap:3px}
+.proj .skbreak u{width:10px;height:10px;border-radius:50%;background:rgba(122,74,51,.14)}
+.proj .skbreak u.f{background:var(--es)}
+.proj .skpod{margin-top:28px}
+.proj .skpcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.proj .skpcards p{margin:0;padding:16px 16px 18px;border-radius:20px;background:#fff;font-size:13px;line-height:1.5;color:#4a3b31}
+.proj .skpcards b{display:block;margin-bottom:6px;font-size:14.5px;letter-spacing:-.01em;color:var(--ink)}
+.proj .skpcards.in p{animation:skin .45s ease both;animation-delay:calc(var(--i)*50ms)}
+
+/* lookbook */
+.proj .sklook{background:var(--cr)}
+.proj .skcol{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:14px;row-gap:24px;padding:6px 0 10px}
+.proj .skpo{position:relative;z-index:1;margin:0;padding:8px 8px 10px;border:0;border-radius:6px;background:#fff;box-shadow:0 22px 40px -26px rgba(59,47,39,.6);transform:rotate(var(--r));transition:transform .35s cubic-bezier(.3,1.4,.5,1);text-align:center}
+.proj .skpo img{display:block;width:100%;height:auto;border-radius:2px}
+.proj .skpo span{display:block;margin-top:6px;font-family:"Reenie Beanie",cursive;font-size:20px;line-height:1;color:var(--es)}
+.proj .skpo:hover{transform:rotate(0) translateY(-6px) scale(1.02);z-index:4}
+.proj .c-tiles{grid-column:4/10;grid-row:1/3;z-index:2;align-self:center;padding:12px 12px 14px}
+.proj .c-tiles span{font-size:24px}
+.proj .c-palm{grid-column:1/5;grid-row:1;align-self:start;margin-top:18px}
+.proj .c-bill{grid-column:9/13;grid-row:1;align-self:start;margin-top:-4px}
+.proj .c-saver{grid-column:1/5;grid-row:2;align-self:end;margin:0 10% 6px 4%}
+.proj .c-glow{grid-column:9/13;grid-row:2;align-self:end;margin-bottom:-6px}
+.proj .skh-per{margin-top:22px}
+.proj .skper{display:grid;grid-template-columns:200px 1fr;gap:clamp(18px,3vw,36px);align-items:start}
+.proj .skptabs{display:grid;gap:8px}
+.proj .skpb{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:18px;background:none;text-align:left;transition:background .25s,border-color .25s}
+.proj .skpb i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--c);font-style:normal;font-size:13px;font-weight:700;color:var(--ink)}
+.proj .skpb:nth-child(3) i{color:#fff}
+.proj .skpb span{font-size:15px;font-weight:600}
+.proj .skpb small{display:block;font-size:12px;font-weight:400;color:var(--mu)}
+.proj .skpb.on{background:#fff;border-color:#fff;box-shadow:0 14px 30px -22px rgba(122,74,51,.6)}
+.proj .skpcard{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(18px,3vw,36px);padding:24px;border-radius:28px;background:#fff}
+.proj .skpq>i{display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--c);font-style:normal;font-weight:700;font-size:18px;margin-bottom:12px}
+.proj .skpn{margin:0;font-size:20px;font-weight:700;letter-spacing:-.02em}
+.proj .skpw{margin:2px 0 14px;font-size:13px;line-height:1.45;color:var(--mu)}
+.proj .skpq blockquote{margin:0;font-family:"Reenie Beanie",cursive;font-size:30px;line-height:1.05;color:var(--es)}
+.proj .skpd>p:first-child{margin:0 0 14px;font-size:14.5px;line-height:1.6;color:#3b2f27}
+.proj .skp2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+.proj .skp2 ul{margin:0;padding:0;list-style:none}
+.proj .skp2 li{position:relative;padding-left:14px;margin-bottom:6px;font-size:13px;line-height:1.45;color:#4a3b31}
+.proj .skp2 li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--la)}
+.proj .skwhy{margin:0;font-size:14px;line-height:1.55;color:#3b2f27}
+.proj .skpcard.in{animation:skin .45s ease both}
+.proj .skpq blockquote{min-height:3em}
+.proj .skpcard .skpq>i{color:var(--ink)}
+
+/* journey */
+.proj .skjour{background:linear-gradient(180deg,var(--cr),var(--be))}
+.proj .skjg{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.proj .skring{position:relative;aspect-ratio:1;--p:1}
+.proj .skrsvg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.proj .skrsvg circle{fill:none;stroke:rgba(122,74,51,.18);stroke-width:1.5}
+.proj .skrsvg .skrp{stroke:var(--co);stroke-width:2.5;stroke-dasharray:var(--p) 6;stroke-linecap:round;transition:stroke-dasharray .6s ease}
+.proj .skn{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:4px;padding:0;border:0;background:none}
+.proj .skn b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;border:1.5px solid var(--line);font-size:14px;transition:background .3s,color .3s,transform .3s,border-color .3s}
+.proj .skn span{font-size:12px;font-weight:600;color:var(--mu);background:var(--cr);padding:1px 6px;border-radius:999px}
+.proj .skn.done b{background:var(--be);border-color:var(--la)}
+.proj .skn.on b{background:var(--ink);border-color:var(--ink);color:#fff;transform:scale(1.12)}
+.proj .skn.on span{color:var(--ink)}
+.proj .skrc{position:absolute;inset:30%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
+.proj .skrs{margin:0;font-family:"Great Vibes",cursive;font-size:clamp(28px,3.2vw,38px);line-height:1;color:var(--es)}
+.proj .skrnext{padding:7px 14px;border:1px solid var(--ink);border-radius:999px;background:none;font-size:12.5px;font-weight:600}
+.proj .skrnext:hover{background:var(--ink);color:#fff}
+.proj .skjd2{padding:26px 28px;border-radius:28px;background:#fff}
+.proj .skjd2 h3{margin:0 0 14px;font-size:28px;letter-spacing:-.03em}
+.proj .skjn{margin:0 0 2px;font-size:12px;color:var(--mu)}
+.proj .skjd2 p:not(.sklb):not(.skjn){margin:0 0 14px;font-size:15px;line-height:1.55;color:#3b2f27}
+.proj .skjd2 .sktp{padding:12px 14px;border-radius:14px;background:var(--be)}
+.proj .skloop{font-family:"Reenie Beanie",cursive;font-size:24px!important;color:var(--co)!important;margin:0!important}
+.proj .skjd2.in{animation:skin .45s ease both}
+
+/* go-to-market */
+.proj .skgtm{background:var(--be)}
+.proj .skchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.proj .skchip{padding:10px 18px;border:1px solid rgba(122,74,51,.25);border-radius:999px;background:rgba(255,255,255,.5);font-size:14px;font-weight:600;transition:background .25s,color .25s,border-color .25s}
+.proj .skchip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.proj .skpil{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(18px,3vw,36px);align-items:center;padding:16px;border-radius:28px;background:#fff}
+.proj .skpil figure{margin:0;border-radius:20px;overflow:hidden}
+.proj .skpil img{display:block;width:100%;height:auto}
+.proj .skpil.wide{grid-template-columns:1fr;gap:18px;padding:16px 16px 24px}
+.proj .skpil.wide>div{padding:0 10px}
+.proj .skpil h3{margin:0 0 8px;font-size:24px;letter-spacing:-.03em}
+.proj .skpil p{margin:0 0 14px;font-size:15px;line-height:1.6;color:#3b2f27;max-width:62ch}
+.proj .sktags{display:flex;flex-wrap:wrap;gap:6px}
+.proj .sktags span{padding:6px 12px;border-radius:999px;background:var(--cr);font-size:12.5px;color:var(--es)}
+.proj .skpil.in{animation:skin .45s ease both}
+
+/* instagram feed */
+.proj .skig{background:var(--be)}
+.proj .skigw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,3vw,48px);align-items:center}
+.proj .skighl{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.proj .skhlc{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:500;color:var(--ink);flex:none}
+.proj .skhlc i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 2px var(--be),0 0 0 3px #cdbba6}
+.proj .skhlc svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.proj .skhlc .hc0{background:var(--cr);color:var(--es)}.proj .skhlc .hc1{background:var(--co);color:var(--cr)}.proj .skhlc .hc2{background:var(--la);color:#fff}.proj .skhlc .hc3{background:#fbf3ea;color:var(--co)}.proj .skhlc .hc4{background:var(--es);color:var(--be)}
+.proj .skigphs{display:flex;justify-content:center;align-items:flex-end}
+.proj .skigph{position:relative;width:clamp(200px,21vw,270px);filter:drop-shadow(0 30px 30px rgba(59,47,39,.3));transform:rotate(-2.5deg)}
+.proj .skigph.b{margin-left:-30px;margin-bottom:-26px;transform:rotate(3deg);z-index:2}
+.proj .skigph .sksc{position:absolute;left:7.3%;top:3.4%;width:85.4%;height:93.2%;overflow:hidden;background:#fff;border-radius:11% / 5.2%;z-index:1}
+.proj .ig{width:400px;min-height:880px;background:#fff;color:#111;font-family:Poppins,sans-serif;font-size:15px}
+.proj .ig :where(button){border:0;padding:0;background:none;cursor:pointer}
+.proj .ig-bar{display:flex;justify-content:space-between;align-items:center;padding:52px 20px 12px;font-size:15px}
+.proj .ig-bar b{font-size:18px;font-weight:600}
+.proj .ig-top{display:flex;align-items:center;gap:22px;padding:6px 20px 12px}
+.proj .ig-av{display:grid;place-items:center;flex:none;width:92px;height:92px;border-radius:50%;background:var(--be);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--co);font-size:21px}
+.proj .ig-av.s{width:34px;height:34px;font-size:8.5px;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--co)}
+.proj .ig-st{display:flex;gap:18px;font-size:13px;color:#555}
+.proj .ig-st span{display:flex;flex-direction:column;align-items:center}
+.proj .ig-st b{font-size:17px;color:#111}
+.proj .ig-bio{padding:0 20px 12px;font-size:14px;line-height:1.45}
+.proj .ig-bio p{margin:2px 0 0}
+.proj .ig-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 20px 16px}
+.proj .ig-btns span{padding:8px;border-radius:8px;background:#efefef;text-align:center;font-size:14px;font-weight:600}
+.proj .ig-btns .dk{background:#111;color:#fff}
+.proj .ig-hl{display:flex;gap:14px;padding:0 20px 16px}
+.proj .ig-hl .skhlc{font-size:11.5px}
+.proj .ig-hl .skhlc i{width:56px;height:56px;box-shadow:0 0 0 2px #fff,0 0 0 3px #ddd}
+.proj .ig-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #eee;text-align:center;font-size:18px;color:#aaa}
+.proj .ig-tabs span{padding:8px 0}
+.proj .ig-tabs .on{color:#111;box-shadow:inset 0 -1.5px #111}
+.proj .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.proj .ig-p{aspect-ratio:4/5;background-size:cover!important;background-position:center!important;transition:opacity .2s}
+.proj .ig-p:hover{opacity:.85}
+.proj .ig-p.on{box-shadow:inset 0 0 0 3px var(--co)}
+.proj .ig-ph{display:flex;align-items:center;gap:10px;padding:8px 16px 10px;font-size:14px}
+.proj .ig-ph span:last-child{margin-left:auto;color:#777}
+.proj .ig-img{aspect-ratio:4/5;background:#f3ede6}
+.proj .ig-img img{display:block;width:100%;height:100%;object-fit:cover}
+.proj .ig-img.in img{animation:skin .4s ease both}
+.proj .ig-act{display:flex;gap:16px;padding:12px 16px 6px}
+.proj .ig-act svg{width:26px;height:26px;fill:none;stroke:#111;stroke-width:1.7;stroke-linejoin:round}
+.proj .ig-act .r{margin-left:auto}
+.proj .ig-cap{margin:0;padding:4px 16px;font-size:14px;line-height:1.45}
+
+/* coded website */
+.proj .skweb{background:var(--cr)}
+.proj .skdev{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:0;margin-top:6px}
+.proj .sklap{position:relative;width:100%;max-width:860px}
+.proj .skph{position:relative;width:clamp(170px,22vw,250px);margin-left:-70px;margin-bottom:-6px;z-index:2;filter:drop-shadow(0 30px 30px rgba(59,47,39,.35))}
+.proj .skframe{display:block;width:100%;height:auto;pointer-events:none;position:relative;z-index:2}
+.proj .sklap .sksc{position:absolute;left:13.85%;top:5.18%;width:71.88%;height:69.9%;overflow-y:auto;overflow-x:hidden;background:#fff;scrollbar-width:none;z-index:3}
+.proj .skph .sksc{position:absolute;left:7.3%;top:3.4%;width:85.4%;height:93.2%;overflow-y:auto;overflow-x:hidden;background:#fff;border-radius:11% / 5.2%;scrollbar-width:none;z-index:1}
+.proj .skph .skframe{z-index:2}
+.proj .sksc::-webkit-scrollbar{display:none}
+.proj .skwtabs{margin-bottom:16px}
+
+/* the site itself */
+.proj .ss{--s-ink:#141414;font-family:Poppins,sans-serif;color:var(--s-ink);background:#faf6f0;min-height:100%}
+.proj .ss-d{width:1100px}
+.proj .ss-m{width:400px}
+.proj .ss :where(button){border:0;background:none;padding:0}
+.proj .ss-h{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:40px;padding:22px 56px;background:#faf6f0;border-bottom:1px solid #e8ddd0}
+.proj .ss-wm{font-size:30px}
+.proj .ss-nav{display:flex;gap:30px;margin:0 auto;font-size:14px;font-weight:500}
+.proj .ss-nav span{cursor:pointer}
+.proj .ss-bag{position:relative;width:24px;height:24px}
+.proj .ss-bag svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6}
+.proj .ss-n{position:absolute;right:-8px;top:-6px;display:grid;place-items:center;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#141414;color:#fff;font-size:10px}
+.proj .ss-bag.pop{animation:sspop .4s ease}
+@keyframes sspop{50%{transform:scale(1.3)}}
+.proj .ss-burger{display:none}
+.proj .ss-prod{display:none}
+.proj .ss[data-v="product"] .ss-home{display:none}
+.proj .ss[data-v="product"] .ss-prod{display:grid}
+.proj .ss-hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:420px;background:#efe6da}
+.proj .ss-ht{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px 56px}
+.proj .ss-k{margin:0 0 8px;font-family:"Great Vibes",cursive;font-size:26px;color:#7A4A33}
+.proj .ss-ht h4{margin:0 0 14px;font-size:50px;font-weight:700;letter-spacing:-.035em;line-height:1.02}
+.proj .ss-ht p{margin:0 0 22px;font-size:15px;line-height:1.55;color:#5c4d42;max-width:34ch}
+.proj .ss-btn{padding:13px 26px!important;background:#141414!important;color:#fff;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-radius:4px}
+.proj .ss-hi{background:center/cover no-repeat}
+.proj .ss-sec{padding:44px 56px}
+.proj .ss-sec h5{margin:0 0 18px;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.proj .ss-shades{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.proj .ss-card{display:block;text-align:center;border:1px solid #e6dbcd!important;border-radius:10px;overflow:hidden;background:#fff!important}
+.proj .ss-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.proj .ss-card span{display:block;padding:10px 0 12px;font-size:14px}
+.proj .ss-refill{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:#f3ebe0}
+.proj .ss-ri{aspect-ratio:1.2;border-radius:12px;background:center/cover no-repeat}
+.proj .ss-refill p:not(.ss-k){font-size:15px;line-height:1.6;color:#5c4d42}
+.proj .ss-link{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.proj .ss-f{display:flex;align-items:center;gap:26px;padding:30px 56px;background:#efe6da;font-size:13px;color:#5c4d42}
+.proj .ss-fl{margin-left:auto}
+.proj .ss-prod{grid-template-columns:1.05fr 1fr;gap:44px;padding:40px 56px 50px}
+.proj .ss-main{aspect-ratio:1.4;border-radius:8px;background:center/cover no-repeat;transition:background-image .3s}
+.proj .ss-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.proj .ss-th{aspect-ratio:1;border-radius:6px!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;opacity:.7;outline:1.5px solid transparent;outline-offset:2px}
+.proj .ss-th.on{opacity:1;outline-color:#141414}
+.proj .ss-crumb{margin:0 0 6px;font-size:12.5px;color:#8a7a6c}
+.proj .ss-info h4{margin:0 0 6px;font-size:32px;font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.proj .ss-sub{margin:0 0 14px;font-size:14px;color:#5c4d42}
+.proj .ss-price{margin:0 0 12px;font-size:22px;font-weight:500}
+.proj .ss-desc{margin:0 0 18px;font-size:14px;line-height:1.6;color:#3b3029}
+.proj .ss-lab{margin:0 0 10px;font-size:14px}
+.proj .ss-dots{display:flex;gap:16px;margin-bottom:18px}
+.proj .ss-dot{display:flex;flex-direction:column;align-items:center;gap:6px;width:58px;font-size:11.5px;line-height:1.2;color:#5c4d42;text-align:center}
+.proj .ss-dot i{width:40px;height:40px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #faf6f0,0 0 0 4px transparent;transition:box-shadow .2s}
+.proj .ss-dot.on i{box-shadow:0 0 0 3px #faf6f0,0 0 0 4.5px #141414}
+.proj .ss-dot.on{color:#141414;font-weight:600}
+.proj .ss-fmt{display:flex;gap:10px;margin-bottom:12px}
+.proj .ss-fmt button{flex:1;padding:12px 10px!important;border:1px solid #cfc2b3!important;border-radius:999px!important;font-size:13.5px}
+.proj .ss-fmt button.on{border-color:#141414!important;box-shadow:inset 0 0 0 1px #141414}
+.proj .ss-buy{display:flex;gap:10px;margin-bottom:16px}
+.proj .ss-qty{display:grid;place-items:center;padding:0 18px;border:1px solid #cfc2b3;border-radius:4px;font-size:14px;letter-spacing:.2em}
+.proj .ss-add{flex:1;padding:14px!important;border-radius:4px!important;background:#141414!important;color:#fff;font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.proj .ss-acc details{border-top:1px solid #e3d8ca;padding:12px 0}
+.proj .ss-acc summary{cursor:pointer;font-size:14px;list-style:none;display:flex;justify-content:space-between}
+.proj .ss-acc summary::after{content:"+"}
+.proj .ss-acc details[open] summary::after{content:"−"}
+.proj .ss-acc p{margin:8px 0 0;font-size:13px;line-height:1.55;color:#5c4d42}
+/* phone version of the site */
+.proj .ss-m .ss-h{gap:12px;padding:46px 24px 14px}
+.proj .ss-m .ss-nav{display:none}
+.proj .ss-m .ss-burger{display:grid;gap:5px;width:20px}
+.proj .ss-m .ss-burger i{height:1.6px;background:#141414}
+.proj .ss-m .ss-wm{font-size:24px;margin-right:auto}
+.proj .ss-m .ss-hero{grid-template-columns:1fr;min-height:0}
+.proj .ss-m .ss-ht{padding:28px 24px 24px}
+.proj .ss-m .ss-ht h4{font-size:34px}
+.proj .ss-m .ss-ht p{font-size:14px}
+.proj .ss-m .ss-hi{aspect-ratio:1.2}
+.proj .ss-m .ss-sec{padding:28px 24px}
+.proj .ss-m .ss-sec h5{font-size:21px}
+.proj .ss-m .ss-shades{grid-template-columns:1fr 1fr;gap:10px}
+.proj .ss-m .ss-refill{grid-template-columns:1fr;gap:16px}
+.proj .ss-m .ss-f{flex-wrap:wrap;gap:8px 14px;padding:24px 24px 40px}
+.proj .ss-m .ss-fl{margin-left:0}
+.proj .ss-m .ss-prod{grid-template-columns:1fr;gap:22px;padding:18px 24px 40px}
+.proj .ss-m .ss-info h4{font-size:26px}
+.proj .ss-m .ss-dots{gap:8px}
+.proj .ss-m .ss-dot{width:auto;flex:1}
+.proj .ss-m .ss-fmt{flex-direction:column}
+
+/* ending */
+.proj .skend{background:var(--ink);color:var(--cr);padding-bottom:40px}
+.proj .skend .skwm{font-size:40px}
+.proj .skcap2{display:flex;align-items:baseline;gap:16px;margin:0 0 20px}
+.proj .skcap2 span{font-family:"Great Vibes",cursive;font-size:30px;color:var(--la)}
+.proj .skidx{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.proj .skidx a{padding:8px 14px;border:1px solid rgba(250,245,238,.25);border-radius:999px;color:var(--cr);font-size:13px;text-decoration:none;transition:background .2s,color .2s}
+.proj .skidx a:hover{background:var(--cr);color:var(--ink)}
+.proj .skidx a[aria-current]{background:var(--co);border-color:var(--co)}
+.proj .sknav{display:flex;justify-content:space-between;gap:16px;padding-top:16px;border-top:1px solid rgba(250,245,238,.2)}
+.proj .sknav a{color:var(--cr);font-weight:700;font-size:14.5px;text-decoration:none}
+.proj .sknav a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* lightbox */
+.proj .sklb2{position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;max-width:min(1100px,94vw);max-height:94vh;padding:0;border:0;background:none;overflow:visible}
+.proj .sklb2::backdrop{background:rgba(20,14,10,.82);backdrop-filter:blur(4px)}
+.proj .sklb2[open]{display:flex;align-items:center;gap:14px}
+.proj .sklb2 figure{margin:0}
+.proj .sklb2 img{display:block;max-width:min(980px,80vw);max-height:84vh;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.proj .sklb2 figcaption{margin-top:10px;text-align:center;font-family:"Reenie Beanie",cursive;font-size:26px;color:#f1e3cf}
+.proj .sklb2 button{display:grid;place-items:center;width:46px;height:46px;flex:none;border:0;border-radius:50%;background:rgba(250,245,238,.92);color:#141414;font-size:20px;cursor:pointer}
+.proj .sklx{position:absolute;right:-6px;top:-56px}
+
+@media (max-width:900px){
+  .proj .skhg,.proj .skdg,.proj .skcg,.proj .skjg,.proj .skid{grid-template-columns:1fr}
+  .proj .skhimg{max-width:460px;aspect-ratio:1.1}
+  .proj .skven{margin:0 auto;width:100%}
+  .proj .skpcards{grid-template-columns:1fr 1fr}
+  .proj .skper{grid-template-columns:1fr}
+  .proj .skptabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .proj .skpcard{grid-template-columns:1fr}
+  .proj .skring{max-width:400px;width:100%;margin:0 auto}
+  .proj .skpil{grid-template-columns:1fr}
+  .proj .skpil figure{aspect-ratio:1.5}
+  .proj .skdev{grid-template-columns:1fr;justify-items:center}
+  .proj .skph{margin:-40px 0 0;width:min(230px,58%)}
+  .proj .sktb{grid-template-columns:1fr}
+  .proj .skigw{grid-template-columns:1fr}
+  .proj .skcol{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:16px}
+  .proj .c-tiles{grid-column:1/-1;grid-row:1}
+  .proj .c-palm{grid-column:1/4;grid-row:2;margin-top:0}
+  .proj .c-bill{grid-column:4/7;grid-row:2;margin-top:14px}
+  .proj .c-saver{grid-column:1/4;grid-row:3;margin:0}
+  .proj .c-glow{grid-column:4/7;grid-row:3;margin:8px 0 0}
+}
+@media (max-width:560px){
+  .proj .skjobs{grid-template-columns:1fr}
+  .proj .skigph{width:46%}
+  .proj .skighl{display:none}
+  .proj .skigph.b{margin-left:-6%}
+  .proj .sk3{grid-template-columns:1fr;gap:10px}
+  .proj .skmarks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proj .skpcards{grid-template-columns:1fr}
+  .proj .skptabs{grid-template-columns:1fr}
+  .proj .skpb{padding:8px 10px}
+  .proj .skp2{grid-template-columns:1fr}
+  .proj .skrow{grid-template-columns:104px 1fr 28px;padding:8px}
+  .proj .skjob{padding:9px 14px;font-size:14px}
+  .proj .b-fe{letter-spacing:.2em;font-size:8.5px}
+  .proj .skmap .b-sk{font-size:20px}
+  .proj .b-rh{font-size:15px}
+  .proj .skn b{width:36px;height:36px;font-size:13px}
+  .proj .skn span{font-size:10.5px}
+  .proj .skrc{inset:28%}
+  .proj .sklb2 button.sklp,.proj .sklb2 button.skln{position:absolute;bottom:-62px}
+  .proj .sklb2 .sklp{left:calc(50% - 56px)}.proj .sklb2 .skln{right:calc(50% - 56px)}
+  .proj .sklb2 img{max-width:92vw}
+}
+@media (prefers-reduced-motion:reduce){.proj .skw *{transition:none!important;animation:none!important}}
+
+/* homepage: 8 folders = 4 + 4 */
+@media (min-width:1000px){.grid .fd:nth-child(5){grid-column:auto/span 2}}
 </style>
 
 <main>
@@ -3416,9 +3881,15 @@ const P = {
     title:'Purr&Pour cat café',
     lead:'A brand for a cat café concept, where guests have coffee with rescued cats and can adopt one.',
     meta:[], body:[]
+  },
+  sknn: {
+    label:'sknn.', sub:'brand project', ac:'#7A4A33', tint:'#FAF5EE', layout:'sk',
+    bg:'radial-gradient(circle at 24% 28%,#FAF5EE,transparent 52%),radial-gradient(circle at 80% 78%,#D9694F,transparent 60%),#F1E3CF',
+    papers:[{img:A('sknn/poster-palm.jpg'),t:'Campaign',e:'JPG'},{img:A('sknn/stick.jpg'),t:'Stick',e:'PNG',wb:1},{img:A('sknn/poster-tiles.jpg'),t:'Poster',e:'JPG'}],
+    title:'sknn.'
   }
 };
-const ORDER = ['stlr','manzor','purr','feirm','meraki','idcard','mha'];
+const ORDER = ['stlr','manzor','purr','feirm','meraki','idcard','mha','sknn'];
 
 
 /* Feirm explorer contents */
@@ -3453,7 +3924,7 @@ const paper = (p,i) => p.svg
   ? `<span class="paper img${p.wb?' wb':''} p${i+1}" style="background-image:url('${p.img}')"><span class="ptag">${esc(p.t)} <i>${p.e}</i></span></span>`
   : `<span class="paper doc p${i+1}"><span class="ptag">${esc(p.t)} <i>${p.e}</i></span></span>`;
 const FCOL = {stlr:['#d9f1f4','#7fd3db','#004c6c'], manzor:['#fde7c2','#f59e0b','#ec4899'], purr:['#dfe7ff','#4d7dff','#0034c8'], feirm:['#d3f2e4','#34d399','#059669'],
-  meraki:['#dff6fa','#0cb8cf','#4d1076'], idcard:['#fde0d0','#fb923c','#ec572e'], mha:['#fbdde4','#f472b6','#e06328']};
+  meraki:['#dff6fa','#0cb8cf','#4d1076'], idcard:['#fde0d0','#fb923c','#ec572e'], mha:['#fbdde4','#f472b6','#e06328'], sknn:['#FAF5EE','#E8C9A8','#D9694F']};
 const fcol = id => { const c = FCOL[id]; return c ? `;--c1:${c[0]};--c2:${c[1]};--c3:${c[2]}` : ''; };
 const folder = (id, extra='') => { const f = P[id]; return `<button class="fd ${extra}" data-open="${id}" aria-label="Open ${esc(f.title)}" style="--bg:${f.bg}${fcol(id)}">
   <span class="back"></span><span class="papers">${f.papers.map(paper).join('')}</span>
@@ -3660,7 +4131,6 @@ const feirmDesk = id => {
       <p class="fqk">what the client said</p>
       <blockquote class="fqbig">“A superbly <span class="nw">in-depth</span> analysis and vision across the business.”</blockquote>
       <p class="fqby">James Freeman, General Manager, Feirm Co-op</p>
-      <p class="dp dsoft">Our pitch won, and James left this comment under my LinkedIn post about the project, for everyone to see.</p>
     </div>
     <div class="fnotif dr" style="--r:2deg;--d:.3s" role="img" aria-label="LinkedIn notification: James Freeman, General Manager at Feirm Coop, commented on my post">
       <p class="fnapp"><span class="fnli" aria-hidden="true">in</span>LinkedIn<small>now</small></p>
@@ -4661,12 +5131,371 @@ const wirePurr = root => { const w = $('.ppw', root); if (!w) return;
   $$('[data-jump]', w).forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href'), w); if (t) { e.preventDefault(); t.scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'start'}); } }));
 };
 
+/* =========================================================
+   sknn. (Brand Management project)
+   ========================================================= */
+const SKA = f => A('sknn/' + f);
+const SKWM = (cls = '') => `<span class="skwm ${cls}">sknn.</span>`;
+const SKFL = (cls = '') => `<svg class="skfl ${cls}" viewBox="0 0 100 100" aria-hidden="true"><g class="skfl-o">${[0,60,120,180,240,300].map(a => `<ellipse cx="50" cy="28" rx="15" ry="21" transform="rotate(${a} 50 50)"/>`).join('')}</g><g class="skfl-i">${[0,60,120,180,240,300].map(a => `<ellipse cx="50" cy="28" rx="15" ry="21" transform="rotate(${a} 50 50)"/>`).join('')}</g><circle class="skfl-c" cx="50" cy="50" r="10"/></svg>`;
+const SKSTAR = (cls = '', st = '') => `<svg class="skstar ${cls}" style="${st}" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C53 34 66 47 100 50C66 53 53 66 50 100C47 66 34 53 0 50C34 47 47 34 50 0Z"/></svg>`;
+
+const SKJOBS = [
+  ['Contour', '#7A4A33', 'The deep espresso end, to sculpt and define.', 'r'],
+  ['Bronze', '#B9814F', 'The warm half of the light end, for a sun-kissed glow.', 'l'],
+  ['Highlight', '#EFD9BD', 'The soft half of the light end, for glow where light hits.', 'l']
+];
+const SKCOL = [['skin beige','#F1E3CF'],['latte taupe','#C9A27C'],['espresso bronze','#7A4A33'],['terracotta coral','#D9694F'],['ink black','#0B0B0B']];
+const SKVAL = [['Smart Simplicity','fewer, multifunctional products that actually do more'],['Quiet Sustainability','refillable, eco-conscious by default, not as a marketing scheme'],['Everyday Empowerment','enhancing natural beauty without overcomplication'],['Mindful Minimalism','rejecting overconsumption, designing just enough shades'],['Skin-first Innovation','makeup that also nourishes and supports skin']];
+
+/* competitors: scores = multifunctionality, skincare benefits, sustainability, shade range, price, brand equity/trend */
+const SKBR = {
+  sknn:['sknn.','b-sk',[5,5,5,3,3,3]],
+  fenty:['FENTY BEAUTY','b-fe',[4,2,2,5,3,5]],
+  rose:['ROSE INC','b-ro',[2,4,4,3,3,3]],
+  rev:['REVOLUTION','b-re',[3,1,1,4,5,3]],
+  rhode:['rhode','b-rh',[3,3,1,2,2,5]],
+  merit:['MERIT','b-me',[2,2,2,3,3,4]]
+};
+const SKCRIT = ['multifunctionality','skincare benefits','sustainability','shade range','price','brand equity / trend'];
+const SKMAPS = [
+  {t:'Price × skincare', x:'skincare integration', y:'price', p:{sknn:[.82,.2],rhode:[.22,.76],rose:[.44,.47],fenty:[-.32,.22],merit:[-.24,-.12],rev:[-.6,-.66]}},
+  {t:'Sustainability × multifunction', x:'multifunctionality', y:'sustainability', p:{sknn:[.7,.72],rose:[-.36,.4],fenty:[.48,-.1],merit:[-.62,-.3],rhode:[.34,-.46],rev:[.34,-.68]}}
+];
+const SKPP = {
+  par:[['Multifunctional format','Like Fenty and Rhode, SKNN offers a versatile stick usable for contouring, bronzing and highlighting.'],['Premium minimalist aesthetic','Shares the clean, modern packaging language common among brands like MERIT and Rose Inc.'],['Skincare-infused formula','Aligns with the “hybrid beauty” trend (e.g. Rose Inc, Rhode), blending skincare and makeup benefits.'],['Clean and cruelty-free positioning','Meets the current consumer expectation for ethical, non-toxic beauty standards.'],['Social media appeal','Aesthetically designed to fit within the “skin-first”, minimalist trend popular on TikTok and Instagram.']],
+  dif:[['Refillable dual-ended design','Unlike most competitors, SKNN’s 3-in-1 stick is refillable and eco-conscious by default, not just by marketing.'],['Triple-function formula','Contour, bronzer and highlighter: all three complexion steps in one stick, simplifying beauty routines.'],['Skin-first actives','Infused with squalane, niacinamide and vitamin E to actively nourish skin while enhancing appearance, a deeper skincare focus than Fenty or Rhode.'],['Mindful minimalism ethos','Promotes “less but better” consumption, rejecting trend-chasing and overproduction.'],['Sustainable luxury positioning','Bridges affordability and eco-luxury: premium feel, refillable format and long-term usability.']]
+};
+const SKPOST = [['poster-tiles.jpg','sunny tiles','c-tiles',-1],['poster-palm.jpg','palm leaves','c-palm',-4],['poster-billboard.jpg','stone-wall billboard','c-bill',3],['poster-saver.jpg','UR ONLY SAVER','c-saver',2.5],['poster-glow.jpg','glow close-up','c-glow',-2.5]];
+const SKPER = [
+  {n:'Sarah Smith', i:'SS', a:22, c:'#EFD9BD', who:'University marketing student and part-time content creator · London / Dublin',
+   q:'I don’t want 10 products — I just want one that actually works and looks good in my bag.',
+   bio:'Confident, expressive and deeply influenced by aesthetics and sustainability. She values brands that feel real (transparent, minimal and smart), follows “clean-girl” and “skin-first” trends, but dislikes cluttered routines or heavy makeup.',
+   hab:['Uses quick, multifunctional products that fit her lifestyle','Loves natural finishes and skincare-infused makeup','Finds new products through TikTok and Instagram micro-influencers'],
+   fru:['Struggles to find sustainable, high-performing products that still look premium','Overwhelmed by fast beauty trends and too many launches'],
+   why:'A refillable, minimalist and smart beauty solution. It matches her aesthetic, simplifies her routine and aligns with her belief in doing more with less.'},
+  {n:'Mary Knights', i:'MK', a:30, c:'#C9A27C', who:'Office manager at a tech company · Austin, Texas',
+   q:'I want beauty that saves me time, looks effortless at work, and aligns with my values.',
+   bio:'Ambitious and organised, but prefers simplicity in her daily routine. She’s mindful of what she buys (reading ingredient labels, recycling, choosing quality over quantity) and loves brands that align with her ethics.',
+   hab:['Uses light, natural makeup for work: subtle contour, soft glow','Prefers time-saving multifunctional products for her 8am routine','Shops mostly online and follows clean beauty brands like Rose Inc, MERIT and Ilia'],
+   fru:['Struggles to find elegant, professional makeup that’s also sustainable','Finds most beauty routines time-consuming and wasteful'],
+   why:'One product for sculpting, bronzing and highlighting, enriched with skin-nourishing actives. It fits her “less but better” mindset while keeping a premium, professional look.'},
+  {n:'Claire Johnson', i:'CJ', a:40, c:'#A8724F', who:'Marketing consultant (hybrid) · Sydney, Australia',
+   q:'At 40, I don’t chase trends — I invest in products that feel good, do good, and last.',
+   bio:'Calm, confident and intentional with her purchases. She prefers timeless products with purpose (less, but better), and her beauty philosophy is “enhance, not cover”: products that complement her skincare rather than replace it.',
+   hab:['Loves refillable and eco-conscious packaging','Follows a minimal, skin-focused routine with multi-use products','Discovers new products via lifestyle blogs, Mecca and eco-beauty retailers'],
+   fru:['Feels most makeup is designed for younger audiences or short-lived trends','Tired of excessive packaging and overcomplicated routines'],
+   why:'SKNN embodies her values: refillable, sustainable and performance-driven, caring for her skin with squalane, niacinamide and vitamin E. Effortless, conscious beauty that ages gracefully.'}
+];
+const SKJOUR = [
+  ['Awareness','First discovers sknn. through calm, minimal content or through a micro-influencer.','Instagram / TikTok / soft PR feature (e.g. Vogue, Refinery29, Mecca blog)'],
+  ['Interest','Gets curious about the refillable and skin-first concept, and explores ingredients and real-skin results.','A clean, editorial-style website / short-form reel explaining the actives and the refill system'],
+  ['Consideration','Compares sknn. to brands like Rhode, Fenty and Rose Inc, assessing value, sustainability and finish.','Side-by-side product education, TikTok try-on videos, before & afters'],
+  ['Purchase','Buys directly from sknn.’s own website or a selected premium beauty retailer.','Luxury e-commerce checkout / minimal unboxing experience / refill incentive'],
+  ['Adoption','Becomes a repeat buyer.','Refill reminder, “How to use 1 stick 3 ways” ritual content, email follow-up'],
+  ['Loyalty','Shares her experience as part of her minimalist lifestyle.','Refill subscription, UGC reposts, micro-ambassador invitation']
+];
+const SKPIL = [
+  ['Ritual ASMR reels','swatch-arm.jpg','Mini “ritual reels” that focus on texture, glow, movement and skin, not loud transitions or filters. A visual identity anchored in soft beige, real skin texture and slow-zoom cinematic calm.',['TikTok: ritual ASMR / GRWM','Instagram: elevated editorial','“3 products replaced by one”','“why refillable matters”']],
+  ['Clean e-commerce UX','web-product.jpg','A clean, beige-toned, minimal website: editorial, not commercial. No cluttered menus, just “Skin Philosophy”, “Refill System”, “Rituals” and “Shop”, plus an interactive refill demo. It acts not just as a store, but as a calm brand museum and onboarding ritual.',['capsule menu','refill demo','slow-motion texture visuals']],
+  ['Micro-influencers','tiktok.jpg','Micro-influencers (5k–50k) chosen for engagement over follower count: creators in minimal beauty, wellness living, design-forward lifestyle and clean fashion. Story-led, not trend-led.',['“How I simplified my routine”','“Switching to refillable beauty”','no celebrity oversaturation']],
+  ['Clean pop-ups','popup.jpg|wide','Editorial features first (Vogue Beauty, Refinery29, Into The Gloss, Byrdie), then conscious alignment with Sephora’s Clean + Planet Positive programme. Not a full mass rollout straight away, to keep the mystique, but future beauty-curated pop-ups such as a Brown Thomas pop-up stand.',['editorial first','Sephora Clean + Planet Positive','Brown Thomas pop-up']],
+  ['Refill loyalty loop','refill.jpg','An eco-intelligent rewards system where a refill earns more than a first-time purchase. No aggressive sales emails: instead, calm refill reminders, “how to clean + refill” tutorials and skin-progress moments. Beauty as a ritual, not habit addiction.',['refill earns more','calm reminders','skin-progress moments']]
+];
+const SKHL = [['ritual','<path d="M12 4c2 3 5 5 5 9a5 5 0 0 1-10 0c0-4 3-6 5-9z"/>'],['refill','<path d="M5 12a7 7 0 0 1 12-5l2 2M19 4v5h-5M19 12a7 7 0 0 1-12 5l-2-2M5 20v-5h5"/>'],['shades','<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><circle cx="12" cy="16" r="3"/>'],['skin','<path d="M4 14c3-1 5-4 8-4s5 3 8 4M7 19c2-1 3-2 5-2s3 1 5 2"/>'],['pop-up','<path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/>']];
+const SKIG = [['post-1','Soft light. Quiet skin. A ritual worth slowing down for.'],['post-5','Three swatches, one stick. Highlight, bronze and contour.'],['post-2','Sunlight, tiles and one stick. Contour, bronze and highlight, all in one.'],['post-4','Everything she needs, in one small bag. less, but better.'],['post-3','Just enough shades, made with undertone research instead of fifty.'],['post-6','Keep the case. Replace only the refill.']];
+const SKSHADES = [['Light Warm','#E8CBA8'],['Medium Neutral','#D2A07A'],['Tan Golden','#B9814F'],['Deep Rich','#7A4A33']];
+
+/* the coded sknn. website: one markup, desktop (d) and phone (m) versions */
+const skSite = m => `<div class="ss ss-${m}" data-v="home" data-sh="1" data-f="full">
+  <header class="ss-h"><span class="ss-burger" aria-hidden="true"><i></i><i></i></span>${SKWM('ss-wm')}<nav class="ss-nav"><span>Skin Philosophy</span><span>Refill System</span><span>Rituals</span><span data-go="product">Shop</span></nav><span class="ss-bag" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="ss-n">0</b></span></header>
+  <div class="ss-home">
+    <section class="ss-hero"><div class="ss-ht"><p class="ss-k">less, but better.</p><h4>sculpt &amp; glow stick. 3 in one</h4><p>Contour, bronze &amp; highlight, infused with squalane, niacinamide &amp; vitamin E.</p><button type="button" class="ss-btn" data-go="product">Shop now</button></div><div class="ss-hi" style="background-image:url('${SKA('web-hero.jpg')}')"></div></section>
+    <section class="ss-sec"><h5>Shop by shade</h5><div class="ss-shades">${SKSHADES.map(([n],i) => `<button type="button" class="ss-card" data-go="product" data-sh="${i}"><img src="${SKA('shade-' + (i + 1) + '.jpg')}" alt="" loading="lazy"><span>${n}</span></button>`).join('')}</div></section>
+    <section class="ss-sec ss-refill"><div class="ss-ri" style="background-image:url('${SKA('refill.jpg')}')"></div><div><p class="ss-k">Refill System</p><h5>Keep the case. Replace the refill.</h5><p>Users keep the outer case and replace only the refill, reducing waste and keeping the stick for the long run.</p><span class="ss-link">How the refill works →</span></div></section>
+    <footer class="ss-f">${SKWM('ss-wm')}<span>luxury-minimal, skin-first beauty tools.</span><span class="ss-fl">Instagram · TikTok</span></footer>
+  </div>
+  <div class="ss-prod">
+    <div class="ss-gal"><div class="ss-main" style="background-image:url('${SKA('web-product.jpg')}')"></div><div class="ss-thumbs">${['web-product.jpg','thumb-1.jpg','thumb-2.jpg','thumb-3.jpg'].map((f,i) => `<button type="button" class="ss-th${i ? '' : ' on'}" data-img="${SKA(f)}" style="background-image:url('${SKA(f)}')" aria-label="Photo ${i + 1}"></button>`).join('')}</div></div>
+    <div class="ss-info"><p class="ss-crumb">shop / face</p><h4>sculpt &amp; glow stick. 3 in one</h4><p class="ss-sub">contour, bronze &amp; highlight infused with squalane, niacinamide &amp; vitamin E</p><p class="ss-price">$36</p>
+      <p class="ss-desc">A 3-in-1 contour, bronzer and highlighter infused with active skincare, built in a refillable, dual-ended format to reduce waste.</p>
+      <p class="ss-lab">Shade: <b class="ss-shn">Medium Neutral</b></p><div class="ss-dots">${SKSHADES.map(([n,c],i) => `<button type="button" class="ss-dot${i === 1 ? ' on' : ''}" data-sh="${i}" style="--c:${c}" aria-label="${n}"><i></i><span>${n}</span></button>`).join('')}</div>
+      <div class="ss-fmt"><button type="button" class="on" data-f="full">Full stick · $36</button><button type="button" data-f="refill">↻ Refill · $24</button></div>
+      <div class="ss-buy"><span class="ss-qty">− 1 +</span><button type="button" class="ss-add">Add to bag</button></div>
+      <div class="ss-acc">${[['How to use','One stick, three jobs: contour with the deep end, bronze and highlight with the light end.'],['Key ingredients','Squalane, niacinamide and vitamin E, to nourish skin while enhancing features.'],['Sustainability','Keep the outer case and replace only the refill. Recyclable PCR plastic, FSC-certified paper cartons.']].map(([t,d],i) => `<details${i ? '' : ' open'}><summary>${t}</summary><p>${d}</p></details>`).join('')}</div>
+    </div>
+  </div>
+</div>`;
+
+const skPage = id => {
+  const nxt = ORDER[(ORDER.indexOf(id) + 1) % ORDER.length];
+  const mp = SKMAPS[0];
+  const board = Object.entries(SKBR).map(([k,[n,c,s]]) => [k,n,c,s,s.reduce((a,b) => a + b, 0)]).sort((a,b) => b[4] - a[4]);
+  return `<div class="skw">
+  <section class="sks skhero"><div class="skin skhg">
+    ${SKSTAR('sk-s1')}${SKSTAR('sk-s2')}
+    <div class="skht">
+      <p class="skk">Brand Management project · created as a team</p>
+      <h1 id="ptitle" class="skt">${SKWM('sk-big')}${SKFL('sk-hfl')}</h1>
+      <p class="skmotto">less, but better.</p>
+      <p class="sklead">A clean-girl beauty brand we built from scratch around one hero product: the <b>Sculpt &amp; Glow Stick</b>, a refillable 3-in-1 contour, bronzer and highlighter. Luxury-minimal, skin-first beauty tools, designed to simplify routines, not add to them.</p>
+      <p class="skcap">“Soft light. Quiet skin. A ritual worth slowing down for.”</p>
+    </div>
+    <figure class="skhimg"><img src="${SKA('poster-palm.jpg')}" alt="sknn. campaign poster: a glowing face among palm leaves"></figure>
+  </div></section>
+
+  <section class="sks sktest"><div class="skin">
+    <div class="skhead"><p class="skscr">the hero product</p><h2 class="skh2">Tap a job to swatch it.</h2></div>
+    <div class="sktb" data-j="0">
+      <div class="sktl">
+        <div class="skstick"><img src="${SKA('stick-white.jpg')}" alt="The sknn. Sculpt &amp; Glow Stick, dual-ended: a contour end and a bronze and highlight end"><span class="skglow g0"></span><span class="skglow g1"></span><span class="skglow g2"></span></div>
+        <div class="skjobs" role="tablist" aria-label="Jobs">${SKJOBS.map(([t,c,d],i) => `<button type="button" role="tab" class="skjob${i ? '' : ' on'}" data-i="${i}" aria-selected="${!i}" style="--c:${c}"><i></i><span>${t}<small>${['deep end','light end','light end'][i]}</small></span></button>`).join('')}</div>
+        <p class="skjd" aria-live="polite"><b>${SKJOBS[0][0]}</b> ${SKJOBS[0][2]}</p>
+        <div class="skact"><span>Squalane</span><span>Niacinamide</span><span>Vitamin E</span><span class="skref">↻ Keep the case, replace only the refill</span></div>
+      </div>
+      <div class="skpad">
+        <div class="skpadh"><p class="sklb">Swatch card <small>draw with your mouse or finger</small></p><button type="button" class="skclr">Clear</button></div>
+        <div class="skcv"><p class="skcvl" aria-hidden="true">${SKWM()} <span>swatch card · sculpt &amp; glow</span></p><canvas aria-label="Swatch card: draw a swatch"></canvas><p class="skhint" aria-hidden="true">swipe a swatch here ↝</p></div>
+        <p class="skpadf">Brush: <b class="skbn">Contour</b><i class="skbd"></i></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sks skdna"><div class="skin">
+    <div class="skhead"><p class="skscr">brand dna</p><h2 class="skh2">The Creator, with an Innocent heart.</h2></div>
+    <div class="skdg">
+      <div class="skven" aria-label="Brand archetype: Creator and Innocent intersection">
+        <span class="skc a"><b>Creator</b><small>inspired design</small></span><span class="skc b"><b>Innocent</b><small>inner harmony</small></span>
+        <span class="skvm">${SKWM()}</span>
+        <p class="sknear">nearby: <i>sage</i> · <i>caregiver</i> · <i>explorer</i></p>
+      </div>
+      <div class="skdt">
+        <p class="sklb">Purpose</p><p class="skq">To cut through beauty clutter with smart, multi-use essentials that care for both skin and planet.</p>
+        <div class="sk3"><div><p class="sklb">Goal</p><p>Create meaningful beauty through simplicity and purpose.</p></div><div><p class="sklb">Core desire</p><p>Innovation, authenticity, expression through design.</p></div><div><p class="sklb">Tone</p><p>Calm. Refined. Minimal. Sincere.</p></div></div>
+        <p class="sklb">Core message</p><p class="skcore">“Less, but better: beauty that breathes.”</p>
+      </div>
+    </div>
+    <div class="skvals">${SKVAL.map(([t,d]) => `<p><b>${t}</b>${d}</p>`).join('')}</div>
+    <div class="skid">
+      <div class="skmarks"><span class="skmk mk1">${SKWM()}</span><span class="skmk mk2">${SKFL()}${SKWM()}</span><span class="skmk mk3">${SKFL()}</span><span class="skmk mk4">${SKWM()}</span></div>
+      <div class="skcols"><p class="sklb">Colours <small>tap to copy</small></p><div class="skblobs">${SKCOL.map(([n,c],i) => `<button type="button" class="skblob b${i}" data-hex="${c}" style="--c:${c}"><i></i><span>${n}<small>${c}</small></span></button>`).join('')}</div></div>
+    </div>
+  </div></section>
+
+  <section class="sks skcomp"><div class="skin">
+    <div class="skhead"><p class="skscr">the shelf</p><h2 class="skh2">sknn. vs. five brands she already knows.</h2></div>
+    <div class="skcg">
+      <div class="skmapw">
+        <div class="skmsw" role="tablist" aria-label="Perceptual maps">${SKMAPS.map((m,i) => `<button type="button" role="tab" class="${i ? '' : 'on'}" data-m="${i}" aria-selected="${!i}">${m.t}</button>`).join('')}</div>
+        <div class="skmap">
+          <span class="skax x"></span><span class="skax y"></span>
+          <span class="skal yt">${mp.y} <b>high</b></span><span class="skal yb">low</span><span class="skal xl">low</span><span class="skal xr">${mp.x} <b>high →</b></span>
+          ${Object.entries(SKBR).map(([k,[n,c]]) => { const [x,y] = mp.p[k]; return `<span class="skpt ${c}" data-k="${k}" style="left:${50 + x * 42}%;top:${50 - y * 42}%">${n}</span>`; }).join('')}
+        </div>
+      </div>
+      <div class="sklbw">
+        <p class="sklb">Scoring analysis <small>out of 30 · tap a brand</small></p>
+        <ol class="skboard">${board.map(([k,n,c,s,t],i) => `<li><button type="button" class="skrow${i ? '' : ' on'}" data-k="${k}"><span class="${c}">${n}</span><i style="--w:${t / 30 * 100}%"></i><b>${t}</b></button></li>`).join('')}</ol>
+        <div class="skbreak" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="skpod">
+      <div class="skpt2" role="tablist" aria-label="Points of parity and difference"><button type="button" role="tab" class="on" data-p="dif" aria-selected="true">Points of difference</button><button type="button" role="tab" data-p="par" aria-selected="false">Points of parity</button></div>
+      <div class="skpcards">${SKPP.dif.map(([t,d],i) => `<p style="--i:${i}"><b>${t}</b>${d}</p>`).join('')}</div>
+    </div>
+  </div></section>
+
+  <section class="sks sklook"><div class="skin">
+    <div class="skhead"><p class="skscr">the campaign</p><h2 class="skh2">Five posters, one quiet mood.</h2><p class="skp">Click a poster to see it bigger.</p></div>
+    <div class="skcol">${SKPOST.map(([f,t,c,r],i) => `<button type="button" class="skpo ${c}" data-i="${i}" style="--r:${r}deg"><img src="${SKA(f)}" alt="sknn. campaign poster: ${t}" loading="lazy"><span>${t}</span></button>`).join('')}</div>
+    <div class="skhead skh-per"><p class="skscr">who she is</p><h2 class="skh2">Three women, one routine.</h2></div>
+    <div class="skper">
+      <div class="skptabs" role="tablist" aria-label="Personas">${SKPER.map((p,i) => `<button type="button" role="tab" class="skpb${i ? '' : ' on'}" data-i="${i}" aria-selected="${!i}" style="--c:${p.c}"><i>${p.i}</i><span>${p.n.split(' ')[0]}<small>${p.a}</small></span></button>`).join('')}</div>
+      <div class="skpcard" aria-live="polite"></div>
+    </div>
+  </div></section>
+
+  <section class="sks skjour"><div class="skin">
+    <div class="skhead"><p class="skscr">the buyer journey</p><h2 class="skh2">One stick, on repeat.</h2><p class="skp">Based on Mary Knights. Step through it: the refill brings her back to the start.</p></div>
+    <div class="skjg">
+      <div class="skring">
+        <svg class="skrsvg" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="82"/><circle class="skrp" cx="100" cy="100" r="82" pathLength="6"/></svg>
+        ${SKJOUR.map(([t],i) => { const a = -90 + i * 60, x = 50 + 41 * Math.cos(a * Math.PI / 180), y = 50 + 41 * Math.sin(a * Math.PI / 180); return `<button type="button" class="skn${i ? '' : ' on'}" data-i="${i}" style="left:${x}%;top:${y}%"><b>${i + 1}</b><span>${t}</span></button>`; }).join('')}
+        <div class="skrc"><p class="skrs">${SKJOUR[0][0]}</p><button type="button" class="skrnext" aria-label="Next stage">next ↻</button></div>
+      </div>
+      <div class="skjd2" aria-live="polite"></div>
+    </div>
+  </div></section>
+
+  <section class="sks skgtm"><div class="skin">
+    <div class="skhead"><p class="skscr">go-to-market</p><h2 class="skh2">Grow slowly, on purpose.</h2><p class="skp">A calm-luxury, slow-power strategy: long-term desirability, not short-term hype.</p></div>
+    <div class="skchips" role="tablist" aria-label="Marketing pillars">${SKPIL.map(([t],i) => `<button type="button" role="tab" class="skchip${i ? '' : ' on'}" data-i="${i}" aria-selected="${!i}">${t}</button>`).join('')}</div>
+    <div class="skpil" aria-live="polite"></div>
+  </div></section>
+
+  <section class="sks skig"><div class="skin skigw">
+    <div class="skigt">
+      <div class="skhead"><p class="skscr">on instagram</p><h2 class="skh2">A feed that feels like skin.</h2><p class="skp">Soft beige, real skin texture and slow, calm visuals, as planned in our social media storytelling. Tap a post to open it.</p></div>
+      <div class="skighl">${SKHL.map(([t,p],i) => `<span class="skhlc"><i class="hc${i}"><svg viewBox="0 0 24 24">${p}</svg></i>${t}</span>`).join('')}</div>
+    </div>
+    <div class="skigphs">
+      <div class="skigph"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="ig">
+        <div class="ig-bar"><span>9:41</span><b>sknnofficial</b><span>☰</span></div>
+        <div class="ig-top"><div class="ig-av">${SKWM()}</div><div class="ig-st"><span><b>6</b>posts</span><span><b>·</b>concept</span><span><b>·</b>account</span></div></div>
+        <div class="ig-bio"><b>sknn.</b><p>Sculpt &amp; define effortlessly. Beauty perfected.<br>less, but better. ↻ refillable</p></div>
+        <div class="ig-btns"><span class="dk">Follow</span><span>Message</span></div>
+        <div class="ig-hl">${SKHL.map(([t,p],i) => `<span class="skhlc"><i class="hc${i}"><svg viewBox="0 0 24 24">${p}</svg></i>${t}</span>`).join('')}</div>
+        <div class="ig-tabs"><span class="on">▦</span><span>▷</span><span>☺</span></div>
+        <div class="ig-grid">${SKIG.map(([f],i) => `<button type="button" class="ig-p${i ? '' : ' on'}" data-i="${i}" style="background-image:url('${SKA('ig/' + f + '-s.jpg')}')" aria-label="Open post ${i + 1}"></button>`).join('')}</div>
+      </div></div></div>
+      <div class="skigph b"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="ig ig-post">
+        <div class="ig-bar"><span>‹</span><b>Posts</b><span></span></div>
+        <div class="ig-ph"><span class="ig-av s">${SKWM()}</span><b>sknnofficial</b><span>···</span></div>
+        <div class="ig-img"><img src="${SKA('ig/' + SKIG[0][0] + '.jpg')}" alt=""></div>
+        <div class="ig-act"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 4 3 11l7 2 2 7z"/></svg><svg class="r" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg></div>
+        <p class="ig-cap"><b>sknnofficial</b> <span>${SKIG[0][1]}</span></p>
+      </div></div></div>
+    </div>
+  </div></section>
+
+  <section class="sks skweb"><div class="skin">
+    <div class="skhead"><p class="skscr">the website</p><h2 class="skh2">A calm brand museum, not a store.</h2><p class="skp">Our website concept, coded for real. Pick a shade, switch to the refill, add it to the bag. It works on the laptop and on the phone.</p></div>
+    <div class="skwtabs" role="tablist" aria-label="Website pages"><button type="button" role="tab" class="on" data-v="home" aria-selected="true">Home</button><button type="button" role="tab" data-v="product" aria-selected="false">Product page</button></div>
+    <div class="skdev">
+      <div class="sklap"><img class="skframe" src="${A('mha/laptop.webp')}" alt=""><div class="sksc" data-base="1100">${skSite('d')}</div></div>
+      <div class="skph"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400">${skSite('m')}</div></div>
+    </div>
+  </div></section>
+
+  <section class="sks skend"><div class="skin">
+    <p class="skcap2">${SKWM()} <span>less, but better.</span></p>
+    <nav class="skidx" aria-label="All projects">${ORDER.map(k => `<a href="#${k}"${k === id ? ' aria-current="page"' : ''}>${esc(P[k].title)}</a>`).join('')}</nav>
+    <div class="sknav"><a href="#work">← All projects</a><a href="#${nxt}">Next: ${esc(P[nxt].title)} →</a></div>
+  </div></section>
+
+  <dialog class="sklb2" aria-label="Campaign poster"><button type="button" class="sklx" aria-label="Close">×</button><button type="button" class="sklp" aria-label="Previous poster">←</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="skln" aria-label="Next poster">→</button></dialog>
+</div>`;
+};
+
+const wireSknn = root => { const w = $('.skw', root); if (!w) return;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tabs = (sel, fn) => { const bs = $$(sel, w); bs.forEach((b,i) => b.addEventListener('click', () => { bs.forEach(o => { const on = o === b; o.classList.toggle('on', on); if (o.hasAttribute('aria-selected')) o.setAttribute('aria-selected', on); }); fn(b, i); })); return bs; };
+  const replay = (el, cls) => { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); };
+  /* 1. swatch tester + draw-your-own swatch card */
+  const tb = $('.sktb', w), jd = $('.skjd', w), bn = $('.skbn', w), bd = $('.skbd', w);
+  const BR = [{c:[122,74,51], sh:0}, {c:[181,122,75], sh:.15}, {c:[233,211,184], sh:1}];
+  let brush = 0;
+  tabs('.skjob', (b, i) => { const [t,c,d] = SKJOBS[i]; brush = i; tb.dataset.j = i; jd.innerHTML = `<b>${t}</b> ${d}`; bn.textContent = t; bd.style.background = c; });
+  bd.style.background = SKJOBS[0][1];
+  const cv = $('.skcv canvas', w), cx = cv.getContext('2d'), hint = $('.skhint', w);
+  const size = () => { const r = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1), W = Math.round(r.width * dpr), H = Math.round(r.height * dpr); if (!W || (cv.width === W && cv.height === H)) return;
+    const old = document.createElement('canvas'); old.width = cv.width; old.height = cv.height; if (cv.width) old.getContext('2d').drawImage(cv, 0, 0);
+    cv.width = W; cv.height = H; if (old.width) cx.drawImage(old, 0, 0, W, H); };
+  size(); if (window.ResizeObserver) new ResizeObserver(size).observe(cv);
+  const pt = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+  const rgb = (c, k, a) => `rgba(${c.map(v => Math.round(Math.max(0, Math.min(255, v + k)))).join(',')},${a})`;
+  let st = null;
+  /* a cream swatch: a soft base with many fine streaks on top, redrawn as one smooth stroke; streaks run dry one by one as the product runs out */
+  const render = () => { const B = BR[st.b], lw = cv.width * .1, P = st.pts, n = P.length;
+    cx.clearRect(0, 0, cv.width, cv.height); cx.drawImage(st.snap, 0, 0);
+    const N = P.map((p, i) => { const a = P[Math.max(0, i - 2)], c = P[Math.min(n - 1, i + 2)], dx = c[0] - a[0], dy = c[1] - a[1], l = Math.hypot(dx, dy) || 1; return [-dy / l, dx / l]; });
+    const tot = st.cum[n - 1];
+    const line = (off, lim, ext = 0, ext2 = 0) => { cx.beginPath(); let f = 1, li = 0; for (let i = 0; i < n && st.cum[i] <= lim; i++) { const x = P[i][0] + N[i][0] * off(i), y = P[i][1] + N[i][1] * off(i);
+      if (f) { cx.moveTo(x - N[i][1] * ext, y + N[i][0] * ext); f = 0; } cx.lineTo(x, y); li = i; }
+      if (!f && st.cum[li] >= tot - 1) { const x = P[li][0] + N[li][0] * off(li), y = P[li][1] + N[li][1] * off(li); cx.lineTo(x + N[li][1] * ext2, y - N[li][0] * ext2); } cx.stroke(); };
+    cx.lineCap = 'round'; cx.lineJoin = 'round';
+    cx.save(); cx.shadowColor = 'rgba(70,45,30,.18)'; cx.shadowBlur = lw * .12; cx.shadowOffsetY = lw * .03;
+    cx.strokeStyle = rgb(B.c, 0, .55); cx.lineWidth = lw * .84; line(() => 0, st.dry * .9); cx.restore();
+    st.br.forEach(b => { const r = lw * .44 * Math.sqrt(Math.max(0, 1 - (2 * b.o) ** 2)); cx.strokeStyle = rgb(B.c, b.k, b.a); cx.lineWidth = lw / st.br.length * b.w; line(i => (b.o * .94 + (b.nz[i] || 0)) * lw, b.len, Math.max(0, r - b.j), Math.max(0, r - b.j2)); });
+    cx.save(); cx.shadowColor = 'rgba(255,250,240,.9)'; cx.shadowBlur = lw * .2; cx.strokeStyle = `rgba(255,251,244,${.1 + B.sh * .22})`; cx.lineWidth = lw * .16; line(() => -lw * .16, st.dry * .85); cx.restore();
+    if (B.sh > .5) { cx.fillStyle = '#fff'; st.sp.forEach(([i, s, r, a]) => { if (i >= n) return; cx.globalAlpha = a; cx.beginPath(); cx.arc(P[i][0] + N[i][0] * s * lw, P[i][1] + N[i][1] * s * lw, r, 0, 7); cx.fill(); }); cx.globalAlpha = 1; } };
+  const add = p => { const L = st.pts[st.pts.length - 1]; st.cum.push(L ? st.cum[st.cum.length - 1] + Math.hypot(p[0] - L[0], p[1] - L[1]) : 0); st.pts.push(p);
+    st.br.forEach(b => { const v = b.nz.length ? b.nz[b.nz.length - 1] : 0; b.nz.push(v * .92 + (Math.random() - .5) * (b.edge ? .05 : .012)); });
+    if (BR[st.b].sh > .5) for (let k = 0; k < 2; k++) st.sp.push([st.pts.length - 1, (Math.random() - .5) * .75, Math.random() * cv.width * .0022 + .5, Math.random() * .85]); };
+  cv.addEventListener('pointerdown', e => { e.preventDefault(); size(); cv.setPointerCapture(e.pointerId);
+    const snap = document.createElement('canvas'); snap.width = cv.width; snap.height = cv.height; snap.getContext('2d').drawImage(cv, 0, 0);
+    const n = 34, W = cv.width, B0 = BR[brush];
+    st = {b: brush, snap, pts: [], cum: [], sp: [], dry: W * (1.5 + Math.random() * .4), br: Array.from({length: n}, (_, i) => { const u = (i + .5) / n - .5, edge = Math.abs(u) > .38;
+      return {o: u * .98, w: 1.4 + Math.random() * 1.2, k: (Math.random() - .5) * 20 + (B0.sh > .5 ? 10 : 0), a: edge ? .3 + Math.random() * .35 : .28 + Math.random() * .3, edge, nz: [], j: Math.random() * W * .006, j2: Math.random() * W * (edge ? .03 : .01), len: W * (edge ? .9 + Math.random() * .9 : 1.3 + Math.random() * .8)}; })};
+    add(pt(e)); add([st.pts[0][0] + .5, st.pts[0][1]]); render(); hint.classList.add('gone'); });
+  cv.addEventListener('pointermove', e => { if (!st) return; const p = pt(e), L = st.pts[st.pts.length - 1]; if (Math.hypot(p[0] - L[0], p[1] - L[1]) < 4) return; add(p); render(); });
+  ['pointerup','pointercancel','lostpointercapture'].forEach(ev => cv.addEventListener(ev, () => { st = null; }));
+  $('.skclr', w).addEventListener('click', () => { cx.clearRect(0, 0, cv.width, cv.height); hint.classList.remove('gone'); });
+  /* 2. colours: tap to copy */
+  const copy = txt => { if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(txt).catch(() => {}); const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); };
+  $$('.skblob', w).forEach(b => b.addEventListener('click', () => { copy(b.dataset.hex); const s = $('small', b); s.textContent = 'copied ✓'; b.classList.add('copied'); clearTimeout(b._t); b._t = setTimeout(() => { s.textContent = b.dataset.hex; b.classList.remove('copied'); }, 1400); }));
+  /* 3. perceptual map + leaderboard + parity/difference */
+  const map = $('.skmap', w);
+  tabs('.skmsw button', (b, i) => { const m = SKMAPS[i];
+    $('.skal.yt', map).innerHTML = `${m.y} <b>high</b>`; $('.skal.xr', map).innerHTML = `${m.x} <b>high →</b>`;
+    $$('.skpt', map).forEach(pt => { const [x,y] = m.p[pt.dataset.k]; pt.style.left = (50 + x * 42) + '%'; pt.style.top = (50 - y * 42) + '%'; }); });
+  const brk = $('.skbreak', w);
+  const showB = k => { const [n,c,s] = SKBR[k]; brk.innerHTML = `<p class="${c}">${n}</p>${SKCRIT.map((t,i) => `<span><em>${t}</em><i>${[1,2,3,4,5].map(v => `<u class="${v <= s[i] ? 'f' : ''}"></u>`).join('')}</i></span>`).join('')}`;
+    $$('.skpt', map).forEach(pt => pt.classList.toggle('hl', pt.dataset.k === k)); };
+  const rows = $$('.skrow', w); rows.forEach(r => r.addEventListener('click', () => { rows.forEach(o => o.classList.toggle('on', o === r)); showB(r.dataset.k); }));
+  $$('.skpt', map).forEach(pt => pt.addEventListener('click', () => { const r = rows.find(o => o.dataset.k === pt.dataset.k); if (r) r.click(); }));
+  showB('sknn');
+  const pc = $('.skpcards', w);
+  tabs('.skpt2 button', b => { pc.innerHTML = SKPP[b.dataset.p].map(([t,d],i) => `<p style="--i:${i}"><b>${t}</b>${d}</p>`).join(''); if (!RM) replay(pc, 'in'); });
+  /* 4. lookbook + lightbox */
+  const dlg = $('.sklb2', w), dim = $('img', dlg), dcap = $('figcaption', dlg); let li = 0;
+  const setL = i => { li = (i + SKPOST.length) % SKPOST.length; const [f,t] = SKPOST[li]; dim.src = SKA(f); dim.alt = 'sknn. campaign poster: ' + t; dcap.textContent = `${t} · ${li + 1}/${SKPOST.length}`; };
+  $$('.skpo', w).forEach(b => b.addEventListener('click', () => { setL(+b.dataset.i); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }));
+  $('.sklp', dlg).addEventListener('click', () => setL(li - 1)); $('.skln', dlg).addEventListener('click', () => setL(li + 1));
+  $('.sklx', dlg).addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowRight') setL(li + 1); if (e.key === 'ArrowLeft') setL(li - 1); });
+  /* personas */
+  const pcard = $('.skpcard', w);
+  const showP = i => { const p = SKPER[i]; pcard.style.setProperty('--c', p.c);
+    pcard.innerHTML = `<div class="skpq"><i>${p.i}</i><p class="skpn">${p.n}, ${p.a}</p><p class="skpw">${p.who}</p><blockquote>“${p.q}”</blockquote></div>
+      <div class="skpd"><p>${p.bio}</p><div class="skp2"><div><p class="sklb">Beauty habits</p><ul>${p.hab.map(h => `<li>${h}</li>`).join('')}</ul></div><div><p class="sklb">Frustrations</p><ul>${p.fru.map(h => `<li>${h}</li>`).join('')}</ul></div></div><p class="sklb">Why sknn. appeals</p><p class="skwhy">${p.why}</p></div>`;
+    if (!RM) replay(pcard, 'in'); };
+  tabs('.skpb', (b, i) => showP(i)); showP(0);
+  /* 5. journey ring */
+  const ring = $('.skring', w), nodes = $$('.skn', w), jdt = $('.skjd2', w), rs = $('.skrs', w); let ji = 0;
+  const showJ = i => { ji = (i + SKJOUR.length) % SKJOUR.length; const [t,b,tp] = SKJOUR[ji];
+    nodes.forEach((n,k) => { n.classList.toggle('on', k === ji); n.classList.toggle('done', k < ji); });
+    ring.style.setProperty('--p', ji + 1); rs.textContent = t;
+    jdt.innerHTML = `<p class="skjn">Stage ${ji + 1} of 6</p><h3>${t}</h3><p class="sklb">What Mary does</p><p>${b}</p><p class="sklb">Where sknn. meets her</p><p class="sktp">${tp}</p>${ji === 5 ? '<p class="skloop">↻ the refill reminder starts the loop again</p>' : ''}`;
+    if (!RM) replay(jdt, 'in'); };
+  nodes.forEach((n,k) => n.addEventListener('click', () => showJ(k)));
+  $('.skrnext', w).addEventListener('click', () => showJ(ji + 1)); showJ(0);
+  /* go-to-market pillars */
+  const pil = $('.skpil', w);
+  const showPil = i => { const [t,ff,d,tags] = SKPIL[i], [f,wide] = ff.split('|'); pil.classList.toggle('wide', !!wide); pil.innerHTML = `<figure><img src="${SKA(f)}" alt="${t}" loading="lazy"></figure><div><h3>${t}</h3><p>${d}</p><p class="sktags">${tags.map(x => `<span>${x}</span>`).join('')}</p></div>`; if (!RM) replay(pil, 'in'); };
+  tabs('.skchip', (b, i) => showPil(i)); showPil(0);
+  /* instagram: tap a post in the grid to open it on the second phone */
+  const igp = $$('.ig-p', w), igi = $('.ig-post .ig-img img', w), igc = $('.ig-post .ig-cap span', w);
+  igp.forEach((b, i) => b.addEventListener('click', () => { igp.forEach(o => o.classList.toggle('on', o === b)); igi.src = SKA('ig/' + SKIG[i][0] + '.jpg'); igc.textContent = SKIG[i][1]; if (!RM) replay(igi.parentNode, 'in'); }));
+  /* the coded website: scale each screen, keep both in sync */
+  const sites = $$('.ss', w), wt = $$('.skwtabs button', w);
+  const setV = v => { sites.forEach(s => { s.dataset.v = v; s.parentNode.scrollTop = 0; }); wt.forEach(b => { const on = b.dataset.v === v; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); };
+  wt.forEach(b => b.addEventListener('click', () => setV(b.dataset.v)));
+  const setSh = i => sites.forEach(s => { s.dataset.sh = i; $$('.ss-dot', s).forEach((d,k) => d.classList.toggle('on', k === +i)); $('.ss-shn', s).textContent = SKSHADES[i][0]; });
+  const setF = f => sites.forEach(s => { s.dataset.f = f; $$('.ss-fmt button', s).forEach(b => b.classList.toggle('on', b.dataset.f === f)); $('.ss-price', s).textContent = f === 'refill' ? '$24' : '$36'; });
+  let bag = 0;
+  sites.forEach(s => {
+    $$('[data-go]', s).forEach(b => b.addEventListener('click', () => { if (b.dataset.sh) setSh(b.dataset.sh); setV(b.dataset.go); }));
+    $$('.ss-dot', s).forEach(d => d.addEventListener('click', () => setSh(d.dataset.sh)));
+    $$('.ss-fmt button', s).forEach(b => b.addEventListener('click', () => setF(b.dataset.f)));
+    $$('.ss-th', s).forEach(t => t.addEventListener('click', () => { $$('.ss-th', s).forEach(o => o.classList.toggle('on', o === t)); $('.ss-main', s).style.backgroundImage = `url('${t.dataset.img}')`; }));
+    $('.ss-add', s).addEventListener('click', e => { bag++; sites.forEach(o => { $('.ss-n', o).textContent = bag; replay($('.ss-bag', o), 'pop'); }); const b = e.currentTarget; b.textContent = 'Added ✓'; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = 'Add to bag'; }, 1300); });
+  });
+  setSh(1);
+  const fit = () => $$('.sksc', w).forEach(sc => { const s = $('.ss,.ig', sc); if (!s) return; s.style.zoom = (sc.clientWidth / +sc.dataset.base).toFixed(4); });
+  fit(); if (window.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.sksc', w).forEach(sc => ro.observe(sc)); }
+  /* sections fade in once */
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('seen'); io.unobserve(en.target); } }), {threshold:.12});
+  $$('.sks', w).forEach(s => io.observe(s));
+};
+
 const page = id => {
   const p = P[id];
   if (p.layout === 'mz') return manzorPage(id);
   if (p.layout === 'mhs') return mhaPage(id);
   if (p.layout === 'idc') return idcPage(id);
   if (p.layout === 'pp') return ppPage(id);
+  if (p.layout === 'sk') return skPage(id);
   if (p.layout === 'brand') return brandPage(id);
   if (p.layout === 'case') return casePage(id);
   if (p.layout === 'desk') return id === 'stlr' ? stlrDesk(id) : feirmDesk(id);
@@ -4771,7 +5600,7 @@ const show = id => {
   const p = P[id];
   proj.style.setProperty('--ac', p.ac); proj.style.setProperty('--tint', p.tint); proj.style.setProperty('--ac2', p.ac2 || p.ac); proj.style.setProperty('--hl', p.hl || p.tint);
   sa.style.scrollBehavior = 'auto'; sa.scrollTop = 0;
-  proj.classList.toggle('bp', !!P[id].layout); proj.innerHTML = page(id); wireManzor(proj); wireMha(proj); wireIdc(proj); wirePurr(proj); wireBrand(proj); wireCase(proj); wireDesk(proj); wirePhones(proj); wireMissing(proj); wireExplorer(proj); wireStories(proj); wireAnim(proj); wirePalettes(proj); wireDecks(proj); wireMerFeed(proj); wireBingo(proj);
+  proj.classList.toggle('bp', !!P[id].layout); proj.innerHTML = page(id); wireManzor(proj); wireMha(proj); wireIdc(proj); wirePurr(proj); wireSknn(proj); wireBrand(proj); wireCase(proj); wireDesk(proj); wirePhones(proj); wireMissing(proj); wireExplorer(proj); wireStories(proj); wireAnim(proj); wirePalettes(proj); wireDecks(proj); wireMerFeed(proj); wireBingo(proj);
   crumb.innerHTML = p.parent ? `Yuliia’s Portfolio / ${esc(P[p.parent].title)} / <b>${esc(p.title)}</b>` : `Yuliia’s Portfolio / <b>${esc(p.title)}</b>`;
   if (!win.classList.contains('on')) { win.classList.add('on'); lockSync(); }
   sa.scrollTop = 0;
@@ -4837,9 +5666,10 @@ const ITEMS = [
   ['proj','Feirm Co-op','',"url('assets/feirm-photo.jpg') center/cover"],
   ['proj','Meraki','',"url('assets/meraki/fold-brand.jpg') center/cover"],
   ['proj','CDCFE ID card','',"url('assets/idcard/fold-face-2324.jpg') center/cover"],
-  ['proj','Melissa Hayward','',"url('assets/mha/thumb-banner.jpg') center/cover"]
+  ['proj','Melissa Hayward','',"url('assets/mha/thumb-banner.jpg') center/cover"],
+  ['proj','sknn.','',"url('assets/sknn/poster-palm.jpg') center/cover"]
 ];
-const SPOTS = [[.14,.2],[.86,.22],[.08,.54],[.92,.52],[.18,.84],[.82,.86],[.5,.92]];
+const SPOTS = [[.14,.2],[.86,.22],[.08,.54],[.92,.52],[.18,.84],[.82,.86],[.5,.92],[.5,.1]];
 const els = ITEMS.map(([kind,name,ext,c]) => { const d = document.createElement('span'); d.className = 'fi';
   d.innerHTML = `<span class="ic ${kind==='doc'?'':kind==='proj'?'pic pjc':kind}" style="--c:${c}">${ext?`<em>${ext}</em>`:''}</span><span class="nm">${name}</span>`;
   fly.appendChild(d); return d; });
