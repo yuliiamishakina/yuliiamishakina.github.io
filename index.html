@@ -3134,6 +3134,7 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
 
 
 
+
 /* ===================== sknn. ===================== */
 .proj .skw{--be:#F1E3CF;--cr:#FAF5EE;--la:#C9A27C;--es:#7A4A33;--co:#D9694F;--ink:#0B0B0B;--mu:#6e5d50;--line:rgba(122,74,51,.16);--skbg:var(--cr);position:relative;overflow:clip;color:var(--ink);background:var(--cr);font-family:Poppins,system-ui,sans-serif}
 .proj .skw *{box-sizing:border-box}
@@ -3381,8 +3382,8 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
 .proj .skigph{position:relative;width:clamp(200px,21vw,270px);filter:drop-shadow(0 30px 30px rgba(59,47,39,.3));transform:rotate(-2.5deg)}
 .proj .skigph.b{margin-left:-30px;margin-bottom:-26px;transform:rotate(3deg);z-index:2}
 .proj .skigph .sksc{position:absolute;left:7.3%;top:3.4%;width:85.4%;height:93.2%;overflow:hidden;background:#fff;border-radius:11% / 5.2%;z-index:1}
-.proj .ig{width:400px;min-height:880px;background:#fff;color:#111;font-family:Poppins,sans-serif;font-size:15px}
-.proj .ig :where(button){border:0;padding:0;background:none;cursor:pointer}
+.proj .igapp{width:400px;min-height:880px;background:#fff;color:#111;font-family:Poppins,sans-serif;font-size:15px}
+.proj .igapp :where(button){border:0;padding:0;background:none;cursor:pointer}
 .proj .ig-bar{display:flex;justify-content:space-between;align-items:center;padding:52px 20px 12px;font-size:15px}
 .proj .ig-bar b{font-size:18px;font-weight:600}
 .proj .ig-top{display:flex;align-items:center;gap:22px;padding:6px 20px 12px}
@@ -3589,6 +3590,9 @@ dialog#cv .dlg-bot a.cvword{background:#fff;color:var(--merlot);box-shadow:inset
 
 /* homepage: 8 folders = 4 + 4 */
 @media (min-width:1000px){.grid .fd:nth-child(5){grid-column:auto/span 2}}
+/* Feirm phone: shadow baked into the image (Safari draws drop-shadow as a box) */
+.dwrap .fphone img{filter:none!important;margin:-13.3%;width:126.7%!important;max-width:none}
+@media (max-width:900px){.dwrap .fphone{margin:70px auto 60px}.dwrap .dproto .stk-proto{position:relative;left:auto;bottom:auto;margin:0 auto}}
 </style>
 
 <main>
@@ -4115,7 +4119,7 @@ const feirmDesk = id => {
     <h2 class="dh2">The website we built</h2><p class="dp dintro">The research turned into wireframes for new and improved pages, and then into a working prototype of the co-op’s website, built to work just as well on a phone in the yard. Pick a page to look around.</p>
     <div class="dproto">
       ${glass('feirm prototype',`<div class="btabs" role="tablist" aria-label="Prototype pages">${PROTO.map(([k,t],i) => `<button type="button" role="tab" class="btab${i?'':' on'}" data-i="${i}" aria-selected="${!i}">${t}</button>`).join('')}</div><div class="bview">${PROTO.map(([k,t],i) => `<img src="${A('feirm/proto-'+k+'.jpg')}" alt="Feirm prototype: ${t}" class="${i?'':'on'}" loading="lazy">`).join('')}</div>`,'dbrowser','--r:0deg')}
-      <figure class="fphone dr" style="--r:3deg;--d:.35s"><img src="${A('feirm/proto-phone.webp')}" alt="The Feirm prototype on a phone" loading="lazy"><figcaption>and on a phone</figcaption></figure>
+      <figure class="fphone dr" style="--r:3deg;--d:.35s"><img src="${A('feirm/proto-phone-sh.webp')}" alt="The Feirm prototype on a phone" loading="lazy"><figcaption>and on a phone</figcaption></figure>
       ${sticky(`<span class="plb">What changed</span><b class="bnote">${PROTO[0][2]}</b>`,'stk-proto','--r:3deg;--d:.5s')}
     </div>
   </div></section>
@@ -5341,7 +5345,7 @@ const skPage = id => {
       <div class="skighl">${SKHL.map(([t,p],i) => `<span class="skhlc"><i class="hc${i}"><svg viewBox="0 0 24 24">${p}</svg></i>${t}</span>`).join('')}</div>
     </div>
     <div class="skigphs">
-      <div class="skigph"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="ig">
+      <div class="skigph"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="igapp">
         <div class="ig-bar"><span>9:41</span><b>sknnofficial</b><span>☰</span></div>
         <div class="ig-top"><div class="ig-av">${SKWM()}</div><div class="ig-st"><span><b>6</b>posts</span><span><b>·</b>concept</span><span><b>·</b>account</span></div></div>
         <div class="ig-bio"><b>sknn.</b><p>Sculpt &amp; define effortlessly. Beauty perfected.<br>less, but better. ↻ refillable</p></div>
@@ -5350,7 +5354,7 @@ const skPage = id => {
         <div class="ig-tabs"><span class="on">▦</span><span>▷</span><span>☺</span></div>
         <div class="ig-grid">${SKIG.map(([f],i) => `<button type="button" class="ig-p${i ? '' : ' on'}" data-i="${i}" style="background-image:url('${SKA('ig/' + f + '-s.jpg')}')" aria-label="Open post ${i + 1}"></button>`).join('')}</div>
       </div></div></div>
-      <div class="skigph b"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="ig ig-post">
+      <div class="skigph b"><img class="skframe" src="${A('desk/phone.webp')}" alt=""><div class="sksc" data-base="400"><div class="igapp ig-post">
         <div class="ig-bar"><span>‹</span><b>Posts</b><span></span></div>
         <div class="ig-ph"><span class="ig-av s">${SKWM()}</span><b>sknnofficial</b><span>···</span></div>
         <div class="ig-img"><img src="${SKA('ig/' + SKIG[0][0] + '.jpg')}" alt=""></div>
@@ -5485,7 +5489,7 @@ const wireSknn = root => { const w = $('.skw', root); if (!w) return;
     $('.ss-add', s).addEventListener('click', e => { bag++; sites.forEach(o => { $('.ss-n', o).textContent = bag; replay($('.ss-bag', o), 'pop'); }); const b = e.currentTarget; b.textContent = 'Added ✓'; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = 'Add to bag'; }, 1300); });
   });
   setSh(1);
-  const fit = () => $$('.sksc', w).forEach(sc => { const s = $('.ss,.ig', sc); if (!s) return; s.style.zoom = (sc.clientWidth / +sc.dataset.base).toFixed(4); });
+  const fit = () => $$('.sksc', w).forEach(sc => { const s = $('.ss,.igapp', sc); if (!s) return; s.style.zoom = (sc.clientWidth / +sc.dataset.base).toFixed(4); });
   fit(); if (window.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.sksc', w).forEach(sc => ro.observe(sc)); }
   /* sections fade in once */
   const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('seen'); io.unobserve(en.target); } }), {threshold:.12});
